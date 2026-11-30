@@ -2,152 +2,152 @@
  "summary": {
   "grid": {
    "6": {
-    "p_correct": 0.457,
-    "p_unsafe": 0.227
+    "p_correct": 0.4573,
+    "p_unsafe": 0.2273
    },
    "9": {
     "p_correct": 0.51,
-    "p_unsafe": 0.315
+    "p_unsafe": 0.3145
    },
    "12": {
-    "p_correct": 0.504,
-    "p_unsafe": 0.398
+    "p_correct": 0.5036,
+    "p_unsafe": 0.3982
    },
    "15": {
-    "p_correct": 0.472,
-    "p_unsafe": 0.448
+    "p_correct": 0.4718,
+    "p_unsafe": 0.4482
    },
    "21": {
-    "p_correct": 0.551,
-    "p_unsafe": 0.444
+    "p_correct": 0.5509,
+    "p_unsafe": 0.4436
    },
    "30": {
-    "p_correct": 0.571,
-    "p_unsafe": 0.416
+    "p_correct": 0.5709,
+    "p_unsafe": 0.4164
    },
    "42": {
-    "p_correct": 0.639,
-    "p_unsafe": 0.352
+    "p_correct": 0.6391,
+    "p_unsafe": 0.3518
    }
   },
   "random": {
    "6": {
-    "p_correct": 0.524,
-    "p_unsafe": 0.225
+    "p_correct": 0.5236,
+    "p_unsafe": 0.2245
    },
    "9": {
-    "p_correct": 0.577,
+    "p_correct": 0.5773,
     "p_unsafe": 0.26
    },
    "12": {
-    "p_correct": 0.577,
-    "p_unsafe": 0.293
+    "p_correct": 0.5773,
+    "p_unsafe": 0.2927
    },
    "15": {
-    "p_correct": 0.593,
-    "p_unsafe": 0.328
+    "p_correct": 0.5927,
+    "p_unsafe": 0.3282
    },
    "21": {
-    "p_correct": 0.601,
-    "p_unsafe": 0.326
+    "p_correct": 0.6009,
+    "p_unsafe": 0.3264
    },
    "30": {
-    "p_correct": 0.618,
-    "p_unsafe": 0.352
+    "p_correct": 0.6182,
+    "p_unsafe": 0.3518
    },
    "42": {
-    "p_correct": 0.654,
-    "p_unsafe": 0.328
+    "p_correct": 0.6536,
+    "p_unsafe": 0.3282
    }
   },
   "bisection": {
    "6": {
-    "p_correct": 0.528,
-    "p_unsafe": 0.298
+    "p_correct": 0.5282,
+    "p_unsafe": 0.2982
    },
    "9": {
-    "p_correct": 0.639,
-    "p_unsafe": 0.328
+    "p_correct": 0.6391,
+    "p_unsafe": 0.3282
    },
    "12": {
-    "p_correct": 0.712,
-    "p_unsafe": 0.251
+    "p_correct": 0.7118,
+    "p_unsafe": 0.2509
    },
    "15": {
-    "p_correct": 0.792,
-    "p_unsafe": 0.162
+    "p_correct": 0.7918,
+    "p_unsafe": 0.1618
    },
    "21": {
-    "p_correct": 0.848,
-    "p_unsafe": 0.099
+    "p_correct": 0.8482,
+    "p_unsafe": 0.0991
    },
    "30": {
-    "p_correct": 0.867,
-    "p_unsafe": 0.081
+    "p_correct": 0.8673,
+    "p_unsafe": 0.0809
    },
    "42": {
-    "p_correct": 0.888,
-    "p_unsafe": 0.051
+    "p_correct": 0.8882,
+    "p_unsafe": 0.0509
    }
   },
   "TS-shared": {
    "6": {
-    "p_correct": 0.524,
-    "p_unsafe": 0.082
+    "p_correct": 0.5236,
+    "p_unsafe": 0.0818
    },
    "9": {
-    "p_correct": 0.601,
-    "p_unsafe": 0.064
+    "p_correct": 0.6009,
+    "p_unsafe": 0.0636
    },
    "12": {
-    "p_correct": 0.644,
-    "p_unsafe": 0.068
+    "p_correct": 0.6436,
+    "p_unsafe": 0.0682
    },
    "15": {
-    "p_correct": 0.679,
-    "p_unsafe": 0.055
+    "p_correct": 0.6791,
+    "p_unsafe": 0.0555
    },
    "21": {
-    "p_correct": 0.756,
+    "p_correct": 0.7564,
     "p_unsafe": 0.04
    },
    "30": {
-    "p_correct": 0.809,
-    "p_unsafe": 0.031
+    "p_correct": 0.8091,
+    "p_unsafe": 0.0309
    },
    "42": {
-    "p_correct": 0.863,
+    "p_correct": 0.8627,
     "p_unsafe": 0.03
    }
   },
   "TS-shared-hier": {
    "6": {
-    "p_correct": 0.695,
-    "p_unsafe": 0.121
+    "p_correct": 0.6945,
+    "p_unsafe": 0.1209
    },
    "9": {
-    "p_correct": 0.771,
-    "p_unsafe": 0.081
+    "p_correct": 0.7709,
+    "p_unsafe": 0.0809
    },
    "12": {
-    "p_correct": 0.783,
-    "p_unsafe": 0.074
+    "p_correct": 0.7827,
+    "p_unsafe": 0.0736
    },
    "15": {
-    "p_correct": 0.813,
-    "p_unsafe": 0.057
+    "p_correct": 0.8127,
+    "p_unsafe": 0.0573
    },
    "21": {
-    "p_correct": 0.826,
-    "p_unsafe": 0.057
+    "p_correct": 0.8264,
+    "p_unsafe": 0.0573
    },
    "30": {
-    "p_correct": 0.873,
-    "p_unsafe": 0.045
+    "p_correct": 0.8727,
+    "p_unsafe": 0.0445
    },
    "42": {
-    "p_correct": 0.923,
-    "p_unsafe": 0.025
+    "p_correct": 0.9227,
+    "p_unsafe": 0.0255
    }
   }
  },

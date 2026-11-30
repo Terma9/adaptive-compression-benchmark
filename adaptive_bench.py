@@ -358,7 +358,7 @@ def main(results_dir, fw="AutoGluon", tau="0.10", delta="0.02", sigma_model="0.0
                     unsafe = li >= 0 and mi is not None and not (f[mi, li] <= tau + delta)   # ... and truly within tau+delta
                     res[m][B]["correct"].append(li >= strict and not unsafe)
                     res[m][B]["unsafe"].append(unsafe)
-    summary = {m: {B: {"p_correct": round(float(np.mean(v["correct"])), 3), "p_unsafe": round(float(np.mean(v["unsafe"])), 3)}
+    summary = {m: {B: {"p_correct": round(float(np.mean(v["correct"])), 4), "p_unsafe": round(float(np.mean(v["unsafe"])), 4)}
                    for B, v in bb.items()} for m, bb in res.items()}
     print(f"\nP(correct answer) by budget (runs per dataset; full thesis grid = 21), {len(names)} datasets x {SEEDS} seeds")
     print(f"{'method':10s} " + " ".join(f"{B:>6d}" for B in BUDGETS))
