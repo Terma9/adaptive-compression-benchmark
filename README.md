@@ -2,6 +2,8 @@
 
 Code and data for the working paper *"One Compression Level Does Not Fit All: Adaptive Benchmarking of Lossy Time Series Compression with Thompson Sampling"* (Simon Kraus, Hasso Plattner Institute, 2026).
 
+Paper: [doi:10.5281/zenodo.24691460](https://doi.org/10.5281/zenodo.24691460)
+
 **Question.** How strongly can a time series dataset be compressed before an AutoML model trained on it gets noticeably worse? The answer differs a lot between datasets, and finding it by evaluating every configuration (a full grid of 20-minute AutoML runs) is expensive and, because AutoML runs are noisy, not even reliable. The paper compares strategies that choose the next AutoML run adaptively: full grid, random order, binary search, and Thompson sampling with a monotone model, with and without a prior shared across datasets.
 
 **Main results (simulation that replays the measured benchmark):**
