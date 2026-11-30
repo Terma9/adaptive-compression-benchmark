@@ -1,0 +1,201 @@
+{
+ "summary": {
+  "grid": {
+   "6": {
+    "p_correct": 0.588,
+    "p_unsafe": 0.062
+   },
+   "9": {
+    "p_correct": 0.67,
+    "p_unsafe": 0.077
+   },
+   "12": {
+    "p_correct": 0.689,
+    "p_unsafe": 0.087
+   },
+   "15": {
+    "p_correct": 0.684,
+    "p_unsafe": 0.11
+   },
+   "21": {
+    "p_correct": 0.883,
+    "p_unsafe": 0.116
+   },
+   "30": {
+    "p_correct": 0.899,
+    "p_unsafe": 0.101
+   },
+   "42": {
+    "p_correct": 0.929,
+    "p_unsafe": 0.071
+   }
+  },
+  "random": {
+   "6": {
+    "p_correct": 0.647,
+    "p_unsafe": 0.058
+   },
+   "9": {
+    "p_correct": 0.723,
+    "p_unsafe": 0.075
+   },
+   "12": {
+    "p_correct": 0.766,
+    "p_unsafe": 0.079
+   },
+   "15": {
+    "p_correct": 0.808,
+    "p_unsafe": 0.08
+   },
+   "21": {
+    "p_correct": 0.839,
+    "p_unsafe": 0.081
+   },
+   "30": {
+    "p_correct": 0.894,
+    "p_unsafe": 0.08
+   },
+   "42": {
+    "p_correct": 0.914,
+    "p_unsafe": 0.071
+   }
+  },
+  "bisection": {
+   "6": {
+    "p_correct": 0.755,
+    "p_unsafe": 0.078
+   },
+   "9": {
+    "p_correct": 0.905,
+    "p_unsafe": 0.095
+   },
+   "12": {
+    "p_correct": 0.955,
+    "p_unsafe": 0.045
+   },
+   "15": {
+    "p_correct": 0.973,
+    "p_unsafe": 0.026
+   },
+   "21": {
+    "p_correct": 0.99,
+    "p_unsafe": 0.009
+   },
+   "30": {
+    "p_correct": 0.986,
+    "p_unsafe": 0.01
+   },
+   "42": {
+    "p_correct": 0.987,
+    "p_unsafe": 0.01
+   }
+  },
+  "TS-shared": {
+   "6": {
+    "p_correct": 0.63,
+    "p_unsafe": 0.023
+   },
+   "9": {
+    "p_correct": 0.766,
+    "p_unsafe": 0.018
+   },
+   "12": {
+    "p_correct": 0.843,
+    "p_unsafe": 0.02
+   },
+   "15": {
+    "p_correct": 0.885,
+    "p_unsafe": 0.015
+   },
+   "21": {
+    "p_correct": 0.945,
+    "p_unsafe": 0.013
+   },
+   "30": {
+    "p_correct": 0.983,
+    "p_unsafe": 0.008
+   },
+   "42": {
+    "p_correct": 0.992,
+    "p_unsafe": 0.006
+   }
+  },
+  "TS-shared-hier": {
+   "6": {
+    "p_correct": 0.854,
+    "p_unsafe": 0.049
+   },
+   "9": {
+    "p_correct": 0.92,
+    "p_unsafe": 0.031
+   },
+   "12": {
+    "p_correct": 0.94,
+    "p_unsafe": 0.026
+   },
+   "15": {
+    "p_correct": 0.969,
+    "p_unsafe": 0.016
+   },
+   "21": {
+    "p_correct": 0.974,
+    "p_unsafe": 0.012
+   },
+   "30": {
+    "p_correct": 0.982,
+    "p_unsafe": 0.011
+   },
+   "42": {
+    "p_correct": 0.99,
+    "p_unsafe": 0.007
+   }
+  }
+ },
+ "sigma_pool": 0.02,
+ "truth": {
+  "AppliancesEnergy": {
+   "best_level": 0.5,
+   "sigma": 0.02
+  },
+  "BeijingPM10Quality": {
+   "best_level": 0.95,
+   "sigma": 0.02
+  },
+  "BeijingPM25Quality": {
+   "best_level": 0.5,
+   "sigma": 0.02
+  },
+  "BenzeneConcentration": {
+   "best_level": 0.75,
+   "sigma": 0.02
+  },
+  "Covid3Month": {
+   "best_level": 0.9,
+   "sigma": 0.02
+  },
+  "FloodModeling1": {
+   "best_level": 0.9,
+   "sigma": 0.02
+  },
+  "FloodModeling2": {
+   "best_level": 0.75,
+   "sigma": 0.05380484109556127
+  },
+  "HouseholdPowerConsumption1": {
+   "best_level": null,
+   "sigma": 0.02
+  },
+  "HouseholdPowerConsumption2": {
+   "best_level": 0.95,
+   "sigma": 0.02
+  },
+  "IEEEPPG": {
+   "best_level": 0.99,
+   "sigma": 0.12498947225276781
+  },
+  "NewsTitleSentiment": {
+   "best_level": 0.99,
+   "sigma": 0.02
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "individual_answers": {
+  "AppliancesEnergy": 0.97,
+  "BeijingPM10Quality": 0.95,
+  "BeijingPM25Quality": 0.5,
+  "BenzeneConcentration": 0.75,
+  "Covid3Month": 0.99,
+  "FloodModeling1": 0.99,
+  "FloodModeling2": 0.5,
+  "HouseholdPowerConsumption1": null,
+  "HouseholdPowerConsumption2": 0.95,
+  "IEEEPPG": 0.99,
+  "NewsTitleSentiment": 0.99
+ },
+ "shared_level": {
+  "0.50": {
+   "too_strong": [
+    "HouseholdPowerConsumption1"
+   ],
+   "too_careful": [
+    "AppliancesEnergy",
+    "BeijingPM10Quality",
+    "BenzeneConcentration",
+    "Covid3Month",
+    "FloodModeling1",
+    "HouseholdPowerConsumption2",
+    "IEEEPPG",
+    "NewsTitleSentiment"
+   ]
+  },
+  "0.75": {
+   "too_strong": [
+    "BeijingPM25Quality",
+    "FloodModeling2",
+    "HouseholdPowerConsumption1"
+   ],
+   "too_careful": [
+    "AppliancesEnergy",
+    "BeijingPM10Quality",
+    "Covid3Month",
+    "FloodModeling1",
+    "HouseholdPowerConsumption2",
+    "IEEEPPG",
+    "NewsTitleSentiment"
+   ]
+  },
+  "0.85": {
+   "too_strong": [
+    "BeijingPM25Quality",
+    "BenzeneConcentration",
+    "FloodModeling2",
+    "HouseholdPowerConsumption1"
+   ],
+   "too_careful": [
+    "AppliancesEnergy",
+    "BeijingPM10Quality",
+    "Covid3Month",
+    "FloodModeling1",
+    "HouseholdPowerConsumption2",
+    "IEEEPPG",
+    "NewsTitleSentiment"
+   ]
+  },
+  "0.90": {
+   "too_strong": [
+    "BeijingPM25Quality",
+    "BenzeneConcentration",
+    "FloodModeling2",
+    "HouseholdPowerConsumption1"
+   ],
+   "too_careful": [
+    "AppliancesEnergy",
+    "BeijingPM10Quality",
+    "Covid3Month",
+    "FloodModeling1",
+    "HouseholdPowerConsumption2",
+    "IEEEPPG",
+    "NewsTitleSentiment"
+   ]
+  },
+  "0.95": {
+   "too_strong": [
+    "BeijingPM25Quality",
+    "BenzeneConcentration",
+    "FloodModeling2",
+    "HouseholdPowerConsumption1"
+   ],
+   "too_careful": [
+    "AppliancesEnergy",
+    "Covid3Month",
+    "FloodModeling1",
+    "IEEEPPG",
+    "NewsTitleSentiment"
+   ]
+  },
+  "0.97": {
+   "too_strong": [
+    "BeijingPM10Quality",
+    "BeijingPM25Quality",
+    "BenzeneConcentration",
+    "FloodModeling2",
+    "HouseholdPowerConsumption1",
+    "HouseholdPowerConsumption2"
+   ],
+   "too_careful": [
+    "Covid3Month",
+    "FloodModeling1",
+    "IEEEPPG",
+    "NewsTitleSentiment"
+   ]
+  },
+  "0.99": {
+   "too_strong": [
+    "AppliancesEnergy",
+    "BeijingPM10Quality",
+    "BeijingPM25Quality",
+    "BenzeneConcentration",
+    "FloodModeling2",
+    "HouseholdPowerConsumption1",
+    "HouseholdPowerConsumption2"
+   ],
+   "too_careful": []
+  }
+ }
+}

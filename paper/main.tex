@@ -1,0 +1,275 @@
+\documentclass[sigconf,nonacm]{acmart}
+
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{xcolor}
+\usepackage{stfloats}
+
+% calmer float layout: one float per column top, more space around floats
+\setcounter{topnumber}{1}
+\setcounter{dbltopnumber}{1}
+\setcounter{totalnumber}{3}
+\setlength{\textfloatsep}{16pt plus 3pt minus 2pt}
+\setlength{\floatsep}{16pt plus 3pt minus 2pt}
+\setlength{\dbltextfloatsep}{18pt plus 3pt minus 2pt}
+\setlength{\dblfloatsep}{16pt plus 3pt minus 2pt}
+
+\settopmatter{printacmref=false}
+\pagestyle{plain}
+
+\newcommand{\lvl}{d}
+\newcommand{\tol}{\tau}
+
+\begin{document}
+
+\title{One Compression Level Does Not Fit All}
+\subtitle{Adaptive Benchmarking of Lossy Time Series Compression with Thompson Sampling}
+
+\author{Simon Kraus}
+\affiliation{%
+  \institution{Hasso Plattner Institute, University of Potsdam}
+  \city{Potsdam}
+  \country{Germany}}
+\email{Simon.Kraus@hpi.uni-potsdam.de}
+
+\begin{abstract}
+Lossy compression makes large time series collections cheaper to store and transmit, but it also changes the data that later analyses are trained on. In earlier work we measured this effect by brute force: eleven regression datasets were compressed with three transforms at seven strengths, and two AutoML systems were trained on every compressed version, at 20 minutes per run. The results show that the strongest level that keeps the AutoML error within 10\% of the uncompressed baseline ranges from \emph{no compression at all} to 99\% of the coefficients dropped, depending on the dataset. A single shared level is too aggressive for five of the eleven datasets. Finding each dataset's own level by evaluating the full grid is expensive, and because a single AutoML run is noisy, it is not even reliable. We therefore treat the benchmark as a sequential decision problem and compare five strategies for choosing the next AutoML run: the full grid, random order, a halving search, and two variants of Thompson sampling built on a monotone model that shares information across compression methods, one of them with a prior borrowed from the other datasets. In a simulation that replays the measured benchmark with run-to-run noise estimated from the data, Thompson sampling with the shared prior found an acceptable level in 85\% of cases after six runs and in 92\% after nine, while evaluating the full grid of 21 configurations once was correct in 88\% of cases. Both Thompson sampling variants gave the fewest unsafe answers. A simple halving search reached similar accuracy from nine runs on and was the most accurate strategy on a held-out second AutoML system. All code and the benchmark table are released.
+\end{abstract}
+
+\keywords{Time series, lossy compression, AutoML, Thompson sampling, adaptive experimentation, benchmarking}
+
+\maketitle
+
+\section{Introduction}
+
+Sensors, meters and wearables produce time series faster than most organisations want to store them. Transform-based lossy compression is a common answer: the series is mapped to a wavelet, Fourier or cosine basis, small coefficients are dropped, and the rest is stored. How many coefficients can be dropped is the central setting. Dropping more saves space, but at some point the analyses that run on the decompressed data start to suffer, and where that point lies depends strongly on the data. In the benchmark used here, the error of an AutoML model on the BeijingPM10 data rises by only about 10\% when 95\% of the coefficients are dropped, whereas on HouseholdPower1 it rises by more than 30\% when only half of them are dropped.
+
+\begin{figure}[b]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_overview.pdf}
+  \caption{Measured AutoML degradation (relative RMSE increase over the uncompressed data, in \%) on FloodModeling1 with AutoGluon, for DCT, DFT and DWT at seven compression levels; every point is one AutoML run of the full grid (21 runs). Numbered circles mark the seven runs chosen by one simulated run of Thompson sampling with a shared prior (budget $B=7$), placed at the tested configuration and its simulated, noisy outcome. Dashed line: 10\% tolerance. The sampler names DWT at 90\%, which is also the strongest level within the tolerance.}
+  \Description{Line chart of the measured AutoML error increase for DCT, DFT and DWT on FloodModeling1 with a dashed 10 percent line. DWT stays lowest. Seven numbered circles cluster around the 10 percent line, and the answer DWT at 90 percent is marked.}
+  \label{fig:overview}
+\end{figure}
+
+In a working paper \cite{kraus2025wp} we benchmarked the Discrete Wavelet Transform (DWT), the Discrete Fourier Transform (DFT) and the Discrete Cosine Transform (DCT) on eight time series datasets and found that no method and no parameter setting was best everywhere. The bachelor thesis behind that paper \cite{kraus2024thesis} went one step further and asked how compression affects a downstream task. For every dataset, method and compression level, the compressed data were used to train two AutoML systems on a time series extrinsic regression task \cite{tan2021tser}. This produced a complete grid of results, but it was expensive: every cell is a 20-minute AutoML run on a 24-core server, and one pass over the grid for one AutoML system took roughly 80 hours of training.
+
+Looking at this grid again, we noticed two things. First, the answer to the practical question \emph{how strongly can I compress before the model gets noticeably worse?} differs a lot between datasets. Second, the grid itself is noisy. AutoML runs are not deterministic, each cell was run once, and some curves go down again at stronger compression, which is unlikely to be a real effect. A full grid is therefore both costly and, near the decision boundary, not fully reliable.
+
+This paper asks whether the same conclusions can be reached with far fewer runs if the next run is chosen based on the results so far. Figure~\ref{fig:overview} illustrates the idea on one dataset. We study three questions:
+
+\textbf{RQ1.} Does one compression level fit all datasets, or does each dataset need its own?
+
+\textbf{RQ2.} How many AutoML runs do adaptive strategies need to find a dataset's level, compared with the full grid?
+
+\textbf{RQ3.} Does information from other datasets help when only a few runs are affordable?
+
+We answer these questions in a simulation that replays the measured benchmark. The contribution is practical: a reusable benchmark table, a task definition with a tolerance band, and a comparison of simple and Bayesian strategies. Thompson sampling with a shared prior was the most reliable strategy for very small budgets and gave the fewest unsafe answers, but a plain halving search turned out to be a strong competitor.
+
+\section{Background and Related Work}
+
+\paragraph{Compression and downstream tasks.}
+Error-bounded compressors such as SZ \cite{di2016sz} and fixed-rate compressors such as ZFP \cite{lindstrom2014zfp} control either the error or the size, and choosing between them per dataset can improve the rate-distortion trade-off considerably \cite{tao2019online}. FRaZ searches the error setting that hits a target compression ratio \cite{underwood2020fraz}, and AdaEdge selects encodings on resource-constrained devices with a multi-armed bandit \cite{liu2024adaedge}. Closest to our setting, Muniz-Cuza et al.\ evaluated how error-bounded lossy compression affects time series forecasting models \cite{munizcuza2024edbt}. These works optimise the compressor itself or measure the effect on a task. We take the measured effect as given and ask how to find a safe setting with few expensive evaluations.
+
+\paragraph{Spending fewer evaluations.}
+Hyperparameter optimisation faces the same cost problem. Successive halving \cite{jamieson2016sh} and Hyperband \cite{li2018hyperband} stop poor configurations early, and Bayesian optimisation \cite{snoek2012bo} models the response surface to decide where to evaluate next. AutoML systems such as auto-sklearn \cite{feurer2015autosklearn}, AutoGluon \cite{erickson2020autogluon} and FLAML \cite{wang2021flaml} use these ideas internally. Our problem sits one level above: each evaluation is a whole AutoML run.
+
+\paragraph{Thompson sampling.}
+Thompson sampling \cite{thompson1933} draws a sample from the posterior and acts as if the sample were true \cite{chapelle2011empirical,russo2018tutorial}. Variants exist for identifying the best arm rather than maximising reward \cite{russo2016ttts,garivier2016optimal}, and for sharing a prior across related tasks \cite{kveton2021metats,hong2022hierts}. Our task, finding the strongest level whose error stays below a threshold, has the same structure as dose-finding in early-phase clinical trials, where the highest dose with acceptable toxicity is sought \cite{oquigley1990crm}, a problem that has also been approached with bandit methods \cite{aziz2021dosefinding}.
+
+\section{Benchmark Data}
+
+The ground truth comes from the bachelor thesis \cite{kraus2024thesis}, which has not been published before. We summarise the setup here; compression details follow the working paper \cite{kraus2025wp}.
+
+\paragraph{Datasets.}
+Eleven datasets from the Monash, UEA and UCR time series extrinsic regression archive \cite{tan2020archive} were used (Table~\ref{tab:datasets}). They cover energy, environmental and health monitoring as well as one text-derived dataset, and their test sets range from 42 to almost 25{,}000 series.
+
+\begin{table}[b]
+  \small
+  \begin{tabular}{@{}llrrr@{}}
+    \toprule
+    Dataset & Domain & Train & Test & Dim.\,$\times$\,len. \\
+    \midrule
+    AppliancesEnergy & energy & 95 & 42 & 24\,$\times$\,144 \\
+    HouseholdPower1/2 & energy & 745 & 686 & 5\,$\times$\,1440 \\
+    BenzeneConcentration & environment & 3{,}349 & 5{,}163 & 8\,$\times$\,240 \\
+    BeijingPM10/PM2.5 & environment & 11{,}918 & 5{,}048 & 9\,$\times$\,24 \\
+    FloodModeling1 & environment & 471 & 202 & 1\,$\times$\,266 \\
+    FloodModeling2 & environment & 466 & 201 & 1\,$\times$\,266 \\
+    Covid3Month & health & 140 & 61 & 1\,$\times$\,84 \\
+    IEEEPPG & health & 1{,}768 & 1{,}328 & 5\,$\times$\,1000 \\
+    NewsTitleSentiment & text & 58{,}213 & 24{,}951 & 3\,$\times$\,144 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Datasets from the TSER archive \cite{tan2020archive}.}
+  \label{tab:datasets}
+\end{table}
+
+\paragraph{Pipeline.}
+Each dataset was compressed with DCT, DFT and DWT, keeping the largest coefficients and dropping a share $\lvl$ of 50, 75, 85, 90, 95, 97 or 99\% of them. After decompression, features were extracted with tsfresh \cite{christ2018tsfresh} and two AutoML systems, AutoGluon-Tabular \cite{erickson2020autogluon} and FLAML \cite{wang2021flaml}, were trained with a time limit of 20 minutes per run and evaluated on the original test split. Every configuration was run once. For a method $m$ and level $\lvl$ we report the relative degradation
+\begin{equation}
+  r_{m,\lvl} = \frac{\mathrm{RMSE}_{m,\lvl}}{\mathrm{RMSE}_{\text{uncompressed}}} - 1 .
+\end{equation}
+The AutoGluon grid is complete (231 compressed configurations); five FLAML configurations are missing.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_heatmap.pdf}
+  \caption{Benchmark grid for AutoGluon. Each cell shows the relative RMSE increase (\%) of the best of the three methods at that compression level; darker cells are worse. Framed cells mark each dataset's strongest level within the 10\% tolerance after monotone smoothing; Household1 has no such level. Rows are sorted by this level.}
+  \Description{Heatmap of eleven datasets by seven compression levels with percentage values and one framed cell per row at very different levels.}
+  \label{fig:heatmap}
+\end{figure}
+
+\section{Method}
+
+\subsection{Task}
+For a dataset and a tolerance $\tol$, the target is the strongest level for which at least one method stays within the tolerance,
+\begin{equation}
+  \lvl^\star(\tol) = \max \{\lvl : \min_m r_{m,\lvl} \le \tol\},
+\end{equation}
+or \emph{no compression} if no level qualifies. We use $\tol = 10\%$. After its budget of $B$ runs, a strategy names a pair $(m,\lvl)$. Because AutoML results vary by one or two percentage points between runs and several datasets have levels within a point of the threshold, an answer that misses the threshold by less than that should not count as wrong. We therefore use an indifference zone of $\delta = 2$ points: an answer counts as \emph{correct} if $\lvl \ge \lvl^\star(\tol-\delta)$ and the named configuration truly satisfies $r_{m,\lvl} \le \tol+\delta$. It is \emph{unsafe} if $r_{m,\lvl} > \tol+\delta$, that is, if following the advice would degrade the model by clearly more than the user accepted.
+
+\subsection{Simulating AutoML runs}
+Replaying the grid as it is would make every repeated run return the same number, which is not how AutoML behaves. We therefore separate a smooth truth from noise. Dropping more coefficients removes strictly more information from the input, so we assume that the expected degradation does not decrease with $\lvl$. For each dataset and method, the truth $f_{m,\lvl}$ is the closest such curve to the measurements, that is, the isotonic (non-decreasing) regression of the observed $r_{m,\lvl}$ over $\lvl$ \cite{barlow1972isotonic}, and the run-to-run noise $\sigma$ is the standard deviation of the residuals, with a floor of 0.02. A simulated AutoML run of configuration $(m,\lvl)$ returns $f_{m,\lvl} + \varepsilon$ with $\varepsilon \sim \mathcal{N}(0,\sigma^2)$. The noise estimates are small for most datasets but reach 0.13 for IEEEPPG on AutoGluon, which matches the visibly erratic curve of that dataset. Since we cannot separate noise from genuine non-monotone effects with one run per cell, we also report results with three times the estimated noise.
+
+\subsection{Strategies}
+All strategies decide with the same threshold $\tol' = \tol + 1$ point, in the middle of the accepted band.
+
+\emph{Full grid} evaluates the configurations in the order of the original benchmark and repeats the grid if the budget allows. With fewer than 21 runs it therefore covers only part of the grid. It answers with the strongest level whose mean observed degradation is at most $\tol'$.
+\emph{Random} draws configurations uniformly and answers in the same way.
+\emph{Halving search} runs a binary search over the levels for each method in turn, starting at 90\%. Once the three searches have converged, it re-tests its current answer and the next stronger level.
+
+The two Bayesian strategies use one model for all three methods of a dataset,
+\begin{equation}
+  r_{m,\lvl_j} = g_0 + \sum_{k \le j} \Delta_k + c_m + u_{m,j}, \qquad \Delta_k \ge 0,
+\end{equation}
+where $g_0$ is the degradation at the weakest level, the increments $\Delta_k$ form a curve shared by all methods, $c_m$ is a method offset ($c_{\text{DCT}} = 0$) and $u_{m,j}$ is a small cell-specific deviation. With Gaussian priors and Gaussian observation noise the posterior over all 30 parameters is Gaussian; monotonicity is imposed on each posterior sample by clipping negative increments to zero. The cumulative sum of non-negative increments makes every curve non-decreasing, and because the increments are shared, a single run of one method also informs the other two. This suits a benchmark in which the methods are often close.
+
+Algorithm~\ref{alg:ts} shows the Thompson sampling loop. Intuitively, the posterior describes which degradation curves are still plausible. In every round one curve is drawn, and the configuration that this curve considers the strongest acceptable one is evaluated. Configurations whose status is uncertain are therefore tested repeatedly, while configurations that are clearly within or clearly beyond the tolerance are skipped; the occasional step to the next stronger level keeps the search from settling too early on a cautious answer. Figure~\ref{fig:overview} shows this behaviour on one dataset. On FloodModeling1 the DWT curve runs along the threshold at 90\% and 95\%, and the sampler evaluates both configurations twice (runs 5 and 6, and runs 3 and 7), whereas DCT and DFT, which lie clearly above the tolerance from 90\% on, are tested at most once. Repeating a configuration only makes sense because single AutoML runs are noisy; without noise, one measurement per configuration would suffice. \emph{TS, own data only} starts from a weak prior. \emph{TS, shared prior} fits the model to each of the other ten datasets and uses the mean and the inflated spread of these fits as prior, so a new dataset starts from what is typical across datasets rather than from an uninformative prior. This is the empirical-Bayes counterpart of hierarchical Thompson sampling \cite{hong2022hierts}. The evaluated dataset is never part of its own prior.
+
+\begin{algorithm}[t]
+\caption{Thompson sampling for the strongest safe level}
+\label{alg:ts}
+\small
+\begin{algorithmic}[1]
+\Require budget $B$, threshold $\tol'$, prior $p_0(\theta)$
+\State run DCT at $\lvl = 90\%$ and update the posterior $p(\theta)$
+\For{$t = 2, \dots, B$}
+  \State draw $\tilde\theta \sim p(\theta)$, compute $\tilde r_{m,\lvl}$
+  \State $(m,\lvl) \gets$ strongest level with $\tilde r_{m,\lvl} \le \tol'$
+  \State with probability $0.25$: $\lvl \gets$ next stronger level
+  \State run AutoML on $(m,\lvl)$, observe $y$, update $p(\theta)$
+\EndFor
+\State \Return strongest $(m,\lvl)$ with $P(r_{m,\lvl} \le \tol') \ge 0.5$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Evaluation and tuning}
+For each dataset, budget $B \in \{6, 9, 12, 15, 21, 30, 42\}$ and strategy we simulate 100 repetitions and report the share of correct and of unsafe answers, averaged over the eleven datasets. The first version of the Bayesian strategies, a straight-line model without the indifference zone, performed poorly. The final settings were chosen on the AutoGluon grid and then frozen: an indifference zone of $\delta = 2$ points, the common decision threshold $\tol' = \tol + 1$ point, an assumed noise standard deviation of 0.04 (0.06 at three times the noise), a prior standard deviation of 0.015 for the cell deviations, a probability of 0.25 for testing the next stronger level, the final rule $P(r \le \tol') \ge 0.5$ and a 1.5-fold inflation of the shared prior's spread. The FLAML grid was not used for any decision and serves as a held-out check.
+
+\section{Results}
+
+\subsection{RQ1: one level does not fit all}
+Figure~\ref{fig:heatmap} shows how differently the datasets react. On NewsTitleSentiment the AutoML error does not change at all, and IEEEPPG tolerates 99\% dropping, which fits the denoising effect on this pulse dataset reported in the thesis \cite{kraus2024thesis}. On HouseholdPower1, on the other hand, the RMSE rises by more than 30\% already at the weakest level. Table~\ref{tab:onesize} makes the consequence explicit. If all datasets used the same level, 90\% would be too aggressive for five datasets and needlessly cautious for four others. The only level that is safe everywhere is no compression. On FLAML the individual answers differ from AutoGluon for a few datasets, for example AppliancesEnergy (50\% versus 97\%), which we attribute partly to the noise discussed above.
+
+\begin{table}[t]
+  \small
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    & \multicolumn{2}{c}{AutoGluon} & \multicolumn{2}{c}{FLAML} \\
+    \cmidrule(lr){2-3}\cmidrule(l){4-5}
+    Shared level & too aggr. & too cautious & too aggr. & too cautious \\
+    \midrule
+    50\% & 1 & 8 & 1 & 8 \\
+    75\% & 3 & 6 & 3 & 7 \\
+    90\% & 5 & 4 & 4 & 7 \\
+    95\% & 7 & 2 & 4 & 5 \\
+    99\% & 9 & 0 & 7 & 0 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Using one shared compression level for all eleven datasets: number of datasets for which that level is too aggressive (AutoML error more than 10\% above uncompressed) or too cautious (a stronger level would still be within 10\%), based on the monotone fit of the grid.}
+  \label{tab:onesize}
+\end{table}
+
+\subsection{RQ2 and RQ3: fewer runs}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_results.pdf}
+  \caption{Share of correct (a, c) and unsafe (b) answers as a function of the budget $B$ (AutoML runs per dataset) on the AutoGluon grid, averaged over 11 datasets $\times$ 100 simulated repetitions. Panel (c) uses three times the estimated run-to-run noise. Shaded bands: 95\% confidence intervals; dotted line: $B=21$, the size of the full grid. Results on the held-out FLAML grid are listed in Table~\ref{tab:results}.}
+  \Description{Three stacked line charts. Thompson sampling with a shared prior is most accurate at six runs and halving search is close from nine runs on; the full grid stays below both. Both Thompson sampling variants give the fewest unsafe answers. Under tripled noise, Thompson sampling with a shared prior is most accurate up to fifteen runs.}
+  \label{fig:results}
+\end{figure}
+
+\begin{table}[t]
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    & \multicolumn{3}{c}{AutoGluon} & \multicolumn{2}{c}{FLAML} & \multicolumn{1}{c}{$3\times$ noise} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-7}
+    Runs & 6 & 9 & 21 & 9 & 21 & 9 \\
+    \midrule
+    Full grid         & .59 & .67 & .88 & .62 & .76 & .51 \\
+    Random order      & .65 & .72 & .84 & .65 & .73 & .58 \\
+    Halving search    & .76 & .91 & \textbf{.99} & \textbf{.83} & \textbf{.92} & .64 \\
+    TS, own data only & .63 & .77 & .94 & .58 & .79 & .60 \\
+    TS, shared prior  & \textbf{.85} & \textbf{.92} & .97 & .68 & .83 & \textbf{.77} \\
+    \bottomrule
+  \end{tabular}
+  \caption{Share of correct answers by budget $B$ (AutoML runs per dataset), averaged over 11 datasets $\times$ 100 simulated repetitions. The FLAML grid was not used for any tuning decision. Best value per column in bold.}
+  \label{tab:results}
+\end{table}
+
+Figure~\ref{fig:results} and Table~\ref{tab:results} summarise the main comparison, which shows three things.
+
+\emph{Adaptive strategies need far fewer runs than the grid.} On AutoGluon the full grid, run once, gives the correct answer for 88\% of the simulated cases. Thompson sampling with the shared prior reaches 85\% after six runs and 92\% after nine; the halving search reaches 91\% after nine. In other words, about 60\% of the AutoML compute of the original benchmark could have been saved without losing accuracy. The grid is not perfect even with all 21 runs because a single noisy run near the threshold can fall on the wrong side, which is the same uncertainty that is hidden in a one-shot benchmark.
+
+\emph{The shared prior matters most when runs are scarce.} With six runs, the shared prior raises the share of correct answers from 63\% to 85\% on AutoGluon and from 49\% to 58\% on FLAML. With 30 or more runs both Thompson sampling variants converge, as the data then outweigh the prior. The effect is strongest at even smaller budgets, which matter whenever each evaluation is expensive. In an additional simulation with three to six AutoML runs per dataset, the shared prior gave 64\%, 74\%, 81\% and 85\% correct answers on AutoGluon, compared with at most 58\%, 64\%, 63\% and 76\% for any other strategy. On FLAML it was within one point of the best strategy at three runs and the best or tied from four runs on (53\%, 54\% and 58\% against at most 48\%, 54\% and 54\%). Halving search and the full grid cannot benefit from earlier datasets at all, because they start every search from scratch.
+
+\emph{Thompson sampling is the most careful strategy.} After nine runs, the two Thompson sampling variants give unsafe answers in 2--4\% of cases, compared with 7--17\% for the other strategies. When the Bayesian model is wrong, it tends to name a level that is one step too cautious, because the final rule requires the posterior to support the answer. Figure~\ref{fig:results}b shows the unsafe share over all budgets, and Figure~\ref{fig:safety} compares the three settings after nine runs, including the held-out FLAML grid, where the Thompson sampling variants are again the safest. Under three times the noise (Figure~\ref{fig:results}c) this matters more: the halving search, which follows single observations, gives unsafe answers in a third of the cases at nine runs, while Thompson sampling with the shared prior stays at 8\% and is the most accurate strategy up to 15 runs.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_safety.pdf}
+  \caption{Share of unsafe answers after $B=9$ AutoML runs per dataset, that is, recommended configurations whose true degradation exceeds 12\% (the 10\% tolerance plus the 2-point indifference zone). Shown for AutoGluon, the held-out FLAML grid and AutoGluon with three times the run-to-run noise. Error bars: 95\% confidence intervals over 1{,}100 simulated cases.}
+  \Description{Grouped bar chart of unsafe answers for five strategies in three settings. The two Thompson sampling bars are the lowest in every group; under tripled noise the other strategies reach 26 to 33 percent.}
+  \label{fig:safety}
+\end{figure}
+
+\emph{Its stated confidence is conservative.} Thompson sampling attaches a posterior probability to every answer. These probabilities are not well calibrated, but they err on the safe side. After nine runs on AutoGluon, answers that were reported as 50--70\% likely to be within the tolerance were within it in 96\% of cases, and the same holds on FLAML. Averaged over all answers, the stated confidence was 74\% on AutoGluon and 70\% on FLAML, while 97\% of the answers were safe in both cases. The reported probability can therefore be read as a lower bound rather than as a precise estimate.
+
+The held-out FLAML grid gives a less favourable picture for accuracy (Table~\ref{tab:results}). Here the halving search is clearly the most accurate strategy from nine runs on (83\% versus 68\% at nine runs, 92\% versus 83\% at 21). Thompson sampling with the shared prior still beats the full grid and random order at every budget and remains the safest strategy, but its accuracy advantage seen on AutoGluon does not carry over. Part of the reason is that the FLAML curves are noisier and less similar to each other, so the shared prior is less informative.
+
+
+\section{Discussion}
+
+The practical message is simple. A benchmark that evaluates every configuration once is expensive and still uncertain near the decision boundary. Choosing runs adaptively saves most of the compute, and even a halving search, which needs no model at all, is a large improvement over the grid. The Bayesian approach adds three things: it is the most accurate option when only a handful of runs are affordable, it uses experience from previous datasets, and its answers are rarely unsafe. If a too aggressive setting is costly, for instance because a deployed model would silently get worse, this careful behaviour is worth more than a few points of accuracy.
+
+From these results we derive a simple rule of thumb. If only a handful of evaluations per dataset are affordable, or if an overly aggressive setting is costly, Thompson sampling with a prior from earlier datasets is the better choice. If ten or more evaluations are affordable and single runs are fairly stable, a halving search is just as accurate, needs no model and is easier to explain. A full grid that evaluates every configuration once is hard to justify: it is the most expensive option and, near the decision boundary, still one of the least reliable.
+
+The setting resembles personalised experimentation more generally. Each dataset has its own optimum, every test is costly, and information from earlier units shortens the search for a new one, much like in combined series of single-subject (N-of-1) trials \cite{zucker1997combining,schork2015oneperson}. We find this parallel useful, but the datasets here are of course not patients, and the simulation is much simpler than a real study.
+
+\paragraph{Limitations.}
+The study is a simulation. The truth is a smoothed version of a grid in which every cell was measured once, so the noise level is estimated rather than observed, and genuine non-monotone effects (such as the denoising effect on IEEEPPG) are flattened by the isotonic fit. The grid has only 21 configurations per dataset, which limits how much any strategy can save. Several settings were tuned on AutoGluon, and the held-out FLAML results show that the advantage of the Bayesian strategy is not stable across systems. Finally, we consider a single tolerance of 10\%; other tolerances may change the ranking.
+
+\paragraph{Future work.} Three extensions are natural. Repeating a subset of AutoML runs would measure the run-to-run noise directly instead of estimating it from a single grid. Short AutoML runs, for instance two minutes instead of twenty, could serve as cheap first probes in a multi-fidelity scheme similar to Hyperband~\cite{li2018hyperband}. Finally, the strategies should be evaluated live rather than in replay, and on further tolerances and AutoML systems.
+
+\section{Conclusion}
+
+One compression level does not fit all datasets: the strongest level that keeps an AutoML model within 10\% of its uncompressed error ranges from no compression to 99\% across eleven datasets. Finding each dataset's level with a full grid costs 21 AutoML runs and is still uncertain. In our simulation, Thompson sampling with a prior shared across datasets found an acceptable level with six to nine runs and gave the fewest unsafe answers, while a simple halving search was equally accurate from nine runs on and more accurate on a held-out AutoML system. Which of the two to prefer depends on the budget and on how costly an aggressive answer is.
+
+\paragraph{Code and data.}
+All random seeds are fixed, and the complete simulation runs in a few minutes on a laptop. The benchmark table, the simulation and all figures are available at\newline \url{https://github.com/Terma9/adaptive-compression-benchmark}.
+
+\begin{acks}
+I thank Prof.\ Dr.\ Matthias Boehm and Carlos Enrique Muniz-Cuza for supervising the bachelor thesis on which this work builds, and the Big Data Engineering group (DAMS) at TU Berlin for providing the compute resources for the AutoML experiments.
+\end{acks}
+
+\setlength{\bibsep}{1pt plus 0.3pt}
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\end{document}

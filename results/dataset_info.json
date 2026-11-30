@@ -1,0 +1,61 @@
+{
+ "AppliancesEnergy": {
+  "dims": "24",
+  "len": "144",
+  "TRAIN": 95,
+  "TEST": 42
+ },
+ "BeijingPM10Quality": {
+  "dims": "9",
+  "len": "24",
+  "TRAIN": 11918,
+  "TEST": 5048
+ },
+ "BeijingPM25Quality": {
+  "dims": "9",
+  "len": "24",
+  "TRAIN": 11918,
+  "TEST": 5048
+ },
+ "BenzeneConcentration": {
+  "dims": "8",
+  "len": "240",
+  "TRAIN": 3349,
+  "TEST": 5163
+ },
+ "Covid3Month": {
+  "TRAIN": 140,
+  "TEST": 61
+ },
+ "FloodModeling1": {
+  "TRAIN": 471,
+  "TEST": 202
+ },
+ "FloodModeling2": {
+  "TRAIN": 466,
+  "TEST": 201
+ },
+ "HouseholdPowerConsumption1": {
+  "dims": "5",
+  "len": "1440",
+  "TRAIN": 745,
+  "TEST": 686
+ },
+ "HouseholdPowerConsumption2": {
+  "dims": "5",
+  "len": "1440",
+  "TRAIN": 745,
+  "TEST": 686
+ },
+ "IEEEPPG": {
+  "dims": "5",
+  "TRAIN": 1768,
+  "TEST": 1328
+ },
+ "NewsTitleSentiment": {
+  "dims": "3",
+  "len": "144",
+  "TRAIN": 58213,
+  "TEST": 24951
+ }
+}
