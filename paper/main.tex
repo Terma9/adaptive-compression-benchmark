@@ -49,7 +49,7 @@ Sensors, meters and wearables produce time series faster than most organisations
 \begin{figure}[b]
   \centering
   \includegraphics[width=\columnwidth]{figures/fig_overview.pdf}
-  \caption{Measured AutoML degradation (relative RMSE increase over the uncompressed data, in \%) on FloodModeling1 with AutoGluon, for DCT, DFT and DWT at seven compression levels; every point is one AutoML run of the full grid (21 runs). Numbered circles mark the seven runs chosen by one simulated run of Thompson sampling with a shared prior (budget $B=7$), placed at the tested configuration and its simulated, noisy outcome. Dashed line: 10\% tolerance. The sampler names DWT at 90\%, which is also the strongest level within the tolerance.}
+  \caption{AutoML error increase (relative RMSE, \%) on FloodModeling1 with AutoGluon. Points: the 21 measured configurations of the full grid. Numbered circles: the seven runs of one simulated Thompson sampling run (shared prior), with noisy outcomes. Dashed: 10\% tolerance. The sampler names DWT at 90\%, the strongest level within the tolerance.}
   \Description{Line chart of the measured AutoML error increase for DCT, DFT and DWT on FloodModeling1 with a dashed 10 percent line. DWT stays lowest. Seven numbered circles cluster around the 10 percent line, and the answer DWT at 90 percent is marked.}
   \label{fig:overview}
 \end{figure}
@@ -117,7 +117,7 @@ The AutoGluon grid is complete (231 compressed configurations); five FLAML confi
 \begin{figure}[t]
   \centering
   \includegraphics[width=\columnwidth]{figures/fig_heatmap.pdf}
-  \caption{Benchmark grid for AutoGluon. Each cell shows the relative RMSE increase (\%) of the best of the three methods at that compression level; darker cells are worse. Framed cells mark each dataset's strongest level within the 10\% tolerance after monotone smoothing; Household1 has no such level. Rows are sorted by this level.}
+  \caption{AutoML error increase (\%) on the AutoGluon grid for the best method at each level. Framed: each dataset's strongest level within 10\%; Household1 has none.}
   \Description{Heatmap of eleven datasets by seven compression levels with percentage values and one framed cell per row at very different levels.}
   \label{fig:heatmap}
 \end{figure}
@@ -198,7 +198,7 @@ Figure~\ref{fig:heatmap} shows how differently the datasets react. On NewsTitleS
 \begin{figure}[t]
   \centering
   \includegraphics[width=\columnwidth]{figures/fig_results.pdf}
-  \caption{Share of correct (a, c) and unsafe (b) answers as a function of the budget $B$ (AutoML runs per dataset) on the AutoGluon grid, averaged over 11 datasets $\times$ 100 simulated repetitions. Panel (c) uses three times the estimated run-to-run noise. Shaded bands: 95\% confidence intervals; dotted line: $B=21$, the size of the full grid. Results on the held-out FLAML grid are listed in Table~\ref{tab:results}.}
+  \caption{Correct (a, c) and unsafe (b) answers over the budget $B$ on AutoGluon, averaged over 11 datasets $\times$ 100 repetitions; (c) with three times the noise. Bands: 95\% confidence intervals; dotted line: size of the full grid. FLAML: Table~\ref{tab:results}.}
   \Description{Three stacked line charts. Thompson sampling with a shared prior is most accurate at six runs and halving search is close from nine runs on; the full grid stays below both. Both Thompson sampling variants give the fewest unsafe answers. Under tripled noise, Thompson sampling with a shared prior is most accurate up to fifteen runs.}
   \label{fig:results}
 \end{figure}
@@ -234,7 +234,7 @@ Figure~\ref{fig:results} and Table~\ref{tab:results} summarise the main comparis
 \begin{figure}[t]
   \centering
   \includegraphics[width=\columnwidth]{figures/fig_safety.pdf}
-  \caption{Share of unsafe answers after $B=9$ AutoML runs per dataset, that is, recommended configurations whose true degradation exceeds 12\% (the 10\% tolerance plus the 2-point indifference zone). Shown for AutoGluon, the held-out FLAML grid and AutoGluon with three times the run-to-run noise. Error bars: 95\% confidence intervals over 1{,}100 simulated cases.}
+  \caption{Unsafe answers (true degradation above 12\%) after $B=9$ runs. Error bars: 95\% confidence intervals.}
   \Description{Grouped bar chart of unsafe answers for five strategies in three settings. The two Thompson sampling bars are the lowest in every group; under tripled noise the other strategies reach 26 to 33 percent.}
   \label{fig:safety}
 \end{figure}
