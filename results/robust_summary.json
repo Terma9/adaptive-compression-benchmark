@@ -1,0 +1,5084 @@
+{
+ "AutoGluon_base": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.5881818181818181,
+     "unsafe": 0.06181818181818182
+    },
+    "random": {
+     "correct": 0.6472727272727273,
+     "unsafe": 0.05818181818181818
+    },
+    "bisection": {
+     "correct": 0.7545454545454546,
+     "unsafe": 0.07818181818181819
+    },
+    "TS-shared": {
+     "correct": 0.63,
+     "unsafe": 0.022727272727272728
+    },
+    "TS-shared-hier": {
+     "correct": 0.8536363636363635,
+     "unsafe": 0.049090909090909095
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.67,
+     "unsafe": 0.07727272727272728
+    },
+    "random": {
+     "correct": 0.7227272727272728,
+     "unsafe": 0.07454545454545455
+    },
+    "bisection": {
+     "correct": 0.9045454545454544,
+     "unsafe": 0.09454545454545454
+    },
+    "TS-shared": {
+     "correct": 0.7663636363636364,
+     "unsafe": 0.018181818181818184
+    },
+    "TS-shared-hier": {
+     "correct": 0.92,
+     "unsafe": 0.030909090909090907
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6890909090909091,
+     "unsafe": 0.08727272727272727
+    },
+    "random": {
+     "correct": 0.7663636363636364,
+     "unsafe": 0.0790909090909091
+    },
+    "bisection": {
+     "correct": 0.9545454545454546,
+     "unsafe": 0.044545454545454555
+    },
+    "TS-shared": {
+     "correct": 0.8427272727272727,
+     "unsafe": 0.020000000000000004
+    },
+    "TS-shared-hier": {
+     "correct": 0.94,
+     "unsafe": 0.026363636363636363
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8827272727272728,
+     "unsafe": 0.11636363636363639
+    },
+    "random": {
+     "correct": 0.839090909090909,
+     "unsafe": 0.08090909090909092
+    },
+    "bisection": {
+     "correct": 0.9900000000000001,
+     "unsafe": 0.00909090909090909
+    },
+    "TS-shared": {
+     "correct": 0.9445454545454546,
+     "unsafe": 0.012727272727272728
+    },
+    "TS-shared-hier": {
+     "correct": 0.9736363636363635,
+     "unsafe": 0.011818181818181818
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   },
+   "random": {
+    "fewer": 9,
+    "equal": 2,
+    "more": 0
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.328,
+     0.844
+    ],
+    "random": [
+     0.518,
+     0.771
+    ],
+    "bisection": [
+     0.561,
+     0.906
+    ],
+    "TS-shared": [
+     0.437,
+     0.805
+    ],
+    "TS-shared-hier": [
+     0.787,
+     0.912
+    ],
+    "TSsh-grid": [
+     0.019,
+     0.514
+    ],
+    "TSsh-bisection": [
+     -0.065,
+     0.298
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.414,
+     0.903
+    ],
+    "random": [
+     0.613,
+     0.825
+    ],
+    "bisection": [
+     0.845,
+     0.96
+    ],
+    "TS-shared": [
+     0.616,
+     0.9
+    ],
+    "TS-shared-hier": [
+     0.873,
+     0.957
+    ],
+    "TSsh-grid": [
+     0.009,
+     0.521
+    ],
+    "TSsh-bisection": [
+     -0.039,
+     0.075
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.033,
+     0.129
+    ],
+    "random": [
+     0.034,
+     0.124
+    ],
+    "bisection": [
+     0.04,
+     0.154
+    ],
+    "TS-shared": [
+     0.0,
+     0.043
+    ],
+    "TS-shared-hier": [
+     0.002,
+     0.079
+    ],
+    "TSsh-grid": [
+     -0.111,
+     0.025
+    ],
+    "TSsh-bisection": [
+     -0.118,
+     -0.018
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.808,
+     0.95
+    ],
+    "random": [
+     0.782,
+     0.891
+    ],
+    "bisection": [
+     0.973,
+     1.0
+    ],
+    "TS-shared": [
+     0.894,
+     0.987
+    ],
+    "TS-shared-hier": [
+     0.94,
+     0.998
+    ],
+    "TSsh-grid": [
+     0.018,
+     0.169
+    ],
+    "TSsh-bisection": [
+     -0.036,
+     0.0
+    ]
+   }
+  }
+ },
+ "AutoGluon_delta0.01": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.4645454545454546,
+     "unsafe": 0.09090909090909091
+    },
+    "random": {
+     "correct": 0.5327272727272727,
+     "unsafe": 0.1
+    },
+    "bisection": {
+     "correct": 0.5772727272727273,
+     "unsafe": 0.17363636363636362
+    },
+    "TS-shared": {
+     "correct": 0.4572727272727272,
+     "unsafe": 0.09363636363636366
+    },
+    "TS-shared-hier": {
+     "correct": 0.6481818181818183,
+     "unsafe": 0.13818181818181818
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.5681818181818181,
+     "unsafe": 0.13272727272727272
+    },
+    "random": {
+     "correct": 0.6409090909090909,
+     "unsafe": 0.11363636363636363
+    },
+    "bisection": {
+     "correct": 0.7745454545454545,
+     "unsafe": 0.1781818181818182
+    },
+    "TS-shared": {
+     "correct": 0.5763636363636363,
+     "unsafe": 0.08272727272727273
+    },
+    "TS-shared-hier": {
+     "correct": 0.7072727272727273,
+     "unsafe": 0.11636363636363636
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.5790909090909091,
+     "unsafe": 0.15727272727272726
+    },
+    "random": {
+     "correct": 0.6745454545454547,
+     "unsafe": 0.13636363636363635
+    },
+    "bisection": {
+     "correct": 0.8218181818181818,
+     "unsafe": 0.12454545454545453
+    },
+    "TS-shared": {
+     "correct": 0.6418181818181817,
+     "unsafe": 0.08454545454545455
+    },
+    "TS-shared-hier": {
+     "correct": 0.7281818181818182,
+     "unsafe": 0.10727272727272727
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8054545454545454,
+     "unsafe": 0.1890909090909091
+    },
+    "random": {
+     "correct": 0.7618181818181818,
+     "unsafe": 0.13545454545454544
+    },
+    "bisection": {
+     "correct": 0.8981818181818181,
+     "unsafe": 0.057272727272727274
+    },
+    "TS-shared": {
+     "correct": 0.7381818181818183,
+     "unsafe": 0.06909090909090909
+    },
+    "TS-shared-hier": {
+     "correct": 0.7781818181818181,
+     "unsafe": 0.07636363636363636
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 3,
+    "more": 2
+   },
+   "random": {
+    "fewer": 7,
+    "equal": 2,
+    "more": 2
+   },
+   "bisection": {
+    "fewer": 6,
+    "equal": 3,
+    "more": 2
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.208,
+     0.721
+    ],
+    "random": [
+     0.409,
+     0.661
+    ],
+    "bisection": [
+     0.335,
+     0.809
+    ],
+    "TS-shared": [
+     0.255,
+     0.655
+    ],
+    "TS-shared-hier": [
+     0.459,
+     0.815
+    ],
+    "TSsh-grid": [
+     -0.143,
+     0.493
+    ],
+    "TSsh-bisection": [
+     -0.142,
+     0.287
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.324,
+     0.8
+    ],
+    "random": [
+     0.526,
+     0.753
+    ],
+    "bisection": [
+     0.614,
+     0.92
+    ],
+    "TS-shared": [
+     0.365,
+     0.781
+    ],
+    "TS-shared-hier": [
+     0.496,
+     0.891
+    ],
+    "TSsh-grid": [
+     -0.196,
+     0.48
+    ],
+    "TSsh-bisection": [
+     -0.256,
+     0.085
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.04,
+     0.266
+    ],
+    "random": [
+     0.054,
+     0.175
+    ],
+    "bisection": [
+     0.066,
+     0.316
+    ],
+    "TS-shared": [
+     0.002,
+     0.187
+    ],
+    "TS-shared-hier": [
+     0.003,
+     0.249
+    ],
+    "TSsh-grid": [
+     -0.147,
+     0.146
+    ],
+    "TSsh-bisection": [
+     -0.156,
+     0.032
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.649,
+     0.936
+    ],
+    "random": [
+     0.678,
+     0.846
+    ],
+    "bisection": [
+     0.781,
+     0.99
+    ],
+    "TS-shared": [
+     0.521,
+     0.926
+    ],
+    "TS-shared-hier": [
+     0.575,
+     0.95
+    ],
+    "TSsh-grid": [
+     -0.247,
+     0.164
+    ],
+    "TSsh-bisection": [
+     -0.267,
+     0.005
+    ]
+   }
+  }
+ },
+ "AutoGluon_delta0.03": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.6918181818181818,
+     "unsafe": 0.026363636363636363
+    },
+    "random": {
+     "correct": 0.7136363636363637,
+     "unsafe": 0.0409090909090909
+    },
+    "bisection": {
+     "correct": 0.8036363636363636,
+     "unsafe": 0.053636363636363635
+    },
+    "TS-shared": {
+     "correct": 0.6845454545454545,
+     "unsafe": 0.02090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.8718181818181816,
+     "unsafe": 0.046363636363636364
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.7845454545454544,
+     "unsafe": 0.04090909090909091
+    },
+    "random": {
+     "correct": 0.7945454545454546,
+     "unsafe": 0.049090909090909095
+    },
+    "bisection": {
+     "correct": 0.9390909090909091,
+     "unsafe": 0.06090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.781818181818182,
+     "unsafe": 0.018181818181818184
+    },
+    "TS-shared-hier": {
+     "correct": 0.9263636363636365,
+     "unsafe": 0.030909090909090907
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.7854545454545455,
+     "unsafe": 0.05090909090909091
+    },
+    "random": {
+     "correct": 0.8418181818181818,
+     "unsafe": 0.04727272727272727
+    },
+    "bisection": {
+     "correct": 0.9718181818181818,
+     "unsafe": 0.02727272727272728
+    },
+    "TS-shared": {
+     "correct": 0.848181818181818,
+     "unsafe": 0.020000000000000004
+    },
+    "TS-shared-hier": {
+     "correct": 0.9472727272727273,
+     "unsafe": 0.024545454545454547
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.9381818181818182,
+     "unsafe": 0.061818181818181814
+    },
+    "random": {
+     "correct": 0.8981818181818181,
+     "unsafe": 0.046363636363636364
+    },
+    "bisection": {
+     "correct": 0.9918181818181818,
+     "unsafe": 0.00818181818181818
+    },
+    "TS-shared": {
+     "correct": 0.9445454545454546,
+     "unsafe": 0.012727272727272728
+    },
+    "TS-shared-hier": {
+     "correct": 0.9736363636363635,
+     "unsafe": 0.011818181818181818
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 5,
+    "equal": 4,
+    "more": 2
+   },
+   "random": {
+    "fewer": 6,
+    "equal": 4,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 5,
+    "equal": 4,
+    "more": 2
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.445,
+     0.905
+    ],
+    "random": [
+     0.587,
+     0.825
+    ],
+    "bisection": [
+     0.599,
+     0.957
+    ],
+    "TS-shared": [
+     0.473,
+     0.878
+    ],
+    "TS-shared-hier": [
+     0.799,
+     0.938
+    ],
+    "TSsh-grid": [
+     -0.024,
+     0.399
+    ],
+    "TSsh-bisection": [
+     -0.097,
+     0.273
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.562,
+     0.954
+    ],
+    "random": [
+     0.682,
+     0.887
+    ],
+    "bisection": [
+     0.892,
+     0.982
+    ],
+    "TS-shared": [
+     0.625,
+     0.921
+    ],
+    "TS-shared-hier": [
+     0.876,
+     0.967
+    ],
+    "TSsh-grid": [
+     -0.044,
+     0.369
+    ],
+    "TSsh-bisection": [
+     -0.057,
+     0.035
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.015,
+     0.072
+    ],
+    "random": [
+     0.015,
+     0.098
+    ],
+    "bisection": [
+     0.018,
+     0.108
+    ],
+    "TS-shared": [
+     0.0,
+     0.043
+    ],
+    "TS-shared-hier": [
+     0.002,
+     0.079
+    ],
+    "TSsh-grid": [
+     -0.062,
+     0.053
+    ],
+    "TSsh-bisection": [
+     -0.068,
+     0.001
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.901,
+     0.973
+    ],
+    "random": [
+     0.83,
+     0.952
+    ],
+    "bisection": [
+     0.975,
+     1.0
+    ],
+    "TS-shared": [
+     0.894,
+     0.987
+    ],
+    "TS-shared-hier": [
+     0.94,
+     0.998
+    ],
+    "TSsh-grid": [
+     -0.002,
+     0.074
+    ],
+    "TSsh-bisection": [
+     -0.037,
+     -0.002
+    ]
+   }
+  }
+ },
+ "AutoGluon_noise0.5": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.6281818181818182,
+     "unsafe": 0.012727272727272728
+    },
+    "random": {
+     "correct": 0.6872727272727274,
+     "unsafe": 0.017272727272727273
+    },
+    "bisection": {
+     "correct": 0.8209090909090908,
+     "unsafe": 0.017272727272727273
+    },
+    "TS-shared": {
+     "correct": 0.6172727272727273,
+     "unsafe": 0.010909090909090908
+    },
+    "TS-shared-hier": {
+     "correct": 0.8818181818181817,
+     "unsafe": 0.04363636363636363
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.7209090909090908,
+     "unsafe": 0.010000000000000002
+    },
+    "random": {
+     "correct": 0.7745454545454546,
+     "unsafe": 0.026363636363636367
+    },
+    "bisection": {
+     "correct": 0.9809090909090908,
+     "unsafe": 0.01909090909090909
+    },
+    "TS-shared": {
+     "correct": 0.7854545454545453,
+     "unsafe": 0.009090909090909092
+    },
+    "TS-shared-hier": {
+     "correct": 0.9372727272727274,
+     "unsafe": 0.024545454545454547
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.7345454545454545,
+     "unsafe": 0.00818181818181818
+    },
+    "random": {
+     "correct": 0.82,
+     "unsafe": 0.024545454545454547
+    },
+    "bisection": {
+     "correct": 0.9918181818181818,
+     "unsafe": 0.007272727272727273
+    },
+    "TS-shared": {
+     "correct": 0.8763636363636365,
+     "unsafe": 0.011818181818181818
+    },
+    "TS-shared-hier": {
+     "correct": 0.9672727272727273,
+     "unsafe": 0.013636363636363636
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.9845454545454545,
+     "unsafe": 0.015454545454545453
+    },
+    "random": {
+     "correct": 0.9109090909090909,
+     "unsafe": 0.017272727272727273
+    },
+    "bisection": {
+     "correct": 0.9954545454545454,
+     "unsafe": 0.004545454545454546
+    },
+    "TS-shared": {
+     "correct": 0.9663636363636364,
+     "unsafe": 0.00818181818181818
+    },
+    "TS-shared-hier": {
+     "correct": 0.9927272727272729,
+     "unsafe": 0.0036363636363636364
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 3,
+    "equal": 6,
+    "more": 2
+   },
+   "random": {
+    "fewer": 3,
+    "equal": 6,
+    "more": 2
+   },
+   "bisection": {
+    "fewer": 4,
+    "equal": 5,
+    "more": 2
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.358,
+     0.898
+    ],
+    "random": [
+     0.552,
+     0.816
+    ],
+    "bisection": [
+     0.615,
+     0.974
+    ],
+    "TS-shared": [
+     0.396,
+     0.826
+    ],
+    "TS-shared-hier": [
+     0.827,
+     0.928
+    ],
+    "TSsh-grid": [
+     -0.005,
+     0.525
+    ],
+    "TSsh-bisection": [
+     -0.097,
+     0.265
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.449,
+     0.988
+    ],
+    "random": [
+     0.66,
+     0.875
+    ],
+    "bisection": [
+     0.967,
+     0.994
+    ],
+    "TS-shared": [
+     0.604,
+     0.936
+    ],
+    "TS-shared-hier": [
+     0.901,
+     0.968
+    ],
+    "TSsh-grid": [
+     -0.047,
+     0.504
+    ],
+    "TSsh-bisection": [
+     -0.075,
+     -0.015
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.001,
+     0.021
+    ],
+    "random": [
+     0.003,
+     0.067
+    ],
+    "bisection": [
+     0.006,
+     0.033
+    ],
+    "TS-shared": [
+     0.0,
+     0.023
+    ],
+    "TS-shared-hier": [
+     0.0,
+     0.063
+    ],
+    "TSsh-grid": [
+     -0.013,
+     0.055
+    ],
+    "TSsh-bisection": [
+     -0.014,
+     0.034
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.971,
+     0.996
+    ],
+    "random": [
+     0.844,
+     0.959
+    ],
+    "bisection": [
+     0.986,
+     1.0
+    ],
+    "TS-shared": [
+     0.926,
+     0.995
+    ],
+    "TS-shared-hier": [
+     0.985,
+     0.999
+    ],
+    "TSsh-grid": [
+     -0.001,
+     0.017
+    ],
+    "TSsh-bisection": [
+     -0.007,
+     0.002
+    ]
+   }
+  }
+ },
+ "AutoGluon_noise0": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.6363636363636364,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.7227272727272728,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 0.8181818181818182,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.6309090909090909,
+     "unsafe": 0.01
+    },
+    "TS-shared-hier": {
+     "correct": 0.9163636363636365,
+     "unsafe": 0.02
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.7272727272727273,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.8127272727272729,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.7981818181818181,
+     "unsafe": 0.0009090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.9600000000000001,
+     "unsafe": 0.007272727272727273
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.7272727272727273,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.8563636363636363,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.8863636363636364,
+     "unsafe": 0.0
+    },
+    "TS-shared-hier": {
+     "correct": 0.9854545454545452,
+     "unsafe": 0.0
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.93,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.980909090909091,
+     "unsafe": 0.0018181818181818182
+    },
+    "TS-shared-hier": {
+     "correct": 0.9972727272727273,
+     "unsafe": 0.0
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 0,
+    "equal": 8,
+    "more": 3
+   },
+   "random": {
+    "fewer": 0,
+    "equal": 8,
+    "more": 3
+   },
+   "bisection": {
+    "fewer": 0,
+    "equal": 8,
+    "more": 3
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.364,
+     0.909
+    ],
+    "random": [
+     0.576,
+     0.863
+    ],
+    "bisection": [
+     0.545,
+     1.0
+    ],
+    "TS-shared": [
+     0.405,
+     0.842
+    ],
+    "TS-shared-hier": [
+     0.87,
+     0.953
+    ],
+    "TSsh-grid": [
+     0.026,
+     0.547
+    ],
+    "TSsh-bisection": [
+     -0.097,
+     0.361
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.455,
+     1.0
+    ],
+    "random": [
+     0.688,
+     0.923
+    ],
+    "bisection": [
+     1.0,
+     1.0
+    ],
+    "TS-shared": [
+     0.609,
+     0.952
+    ],
+    "TS-shared-hier": [
+     0.937,
+     0.979
+    ],
+    "TSsh-grid": [
+     -0.033,
+     0.512
+    ],
+    "TSsh-bisection": [
+     -0.063,
+     -0.021
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.0,
+     0.0
+    ],
+    "random": [
+     0.0,
+     0.0
+    ],
+    "bisection": [
+     0.0,
+     0.0
+    ],
+    "TS-shared": [
+     0.0,
+     0.003
+    ],
+    "TS-shared-hier": [
+     0.0,
+     0.017
+    ],
+    "TSsh-grid": [
+     0.0,
+     0.017
+    ],
+    "TSsh-bisection": [
+     0.0,
+     0.017
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     1.0,
+     1.0
+    ],
+    "random": [
+     0.856,
+     0.982
+    ],
+    "bisection": [
+     1.0,
+     1.0
+    ],
+    "TS-shared": [
+     0.948,
+     0.999
+    ],
+    "TS-shared-hier": [
+     0.993,
+     1.0
+    ],
+    "TSsh-grid": [
+     -0.007,
+     0.0
+    ],
+    "TSsh-bisection": [
+     -0.007,
+     0.0
+    ]
+   }
+  }
+ },
+ "AutoGluon_noise2": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.5154545454545455,
+     "unsafe": 0.14909090909090908
+    },
+    "random": {
+     "correct": 0.5681818181818182,
+     "unsafe": 0.15000000000000002
+    },
+    "bisection": {
+     "correct": 0.6181818181818183,
+     "unsafe": 0.20181818181818179
+    },
+    "TS-shared": {
+     "correct": 0.5836363636363636,
+     "unsafe": 0.049999999999999996
+    },
+    "TS-shared-hier": {
+     "correct": 0.7872727272727272,
+     "unsafe": 0.08545454545454546
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.5772727272727273,
+     "unsafe": 0.20727272727272725
+    },
+    "random": {
+     "correct": 0.6381818181818182,
+     "unsafe": 0.18090909090909094
+    },
+    "bisection": {
+     "correct": 0.7300000000000001,
+     "unsafe": 0.25000000000000006
+    },
+    "TS-shared": {
+     "correct": 0.6827272727272727,
+     "unsafe": 0.05545454545454545
+    },
+    "TS-shared-hier": {
+     "correct": 0.8336363636363636,
+     "unsafe": 0.07090909090909091
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.5763636363636363,
+     "unsafe": 0.2718181818181818
+    },
+    "random": {
+     "correct": 0.6581818181818183,
+     "unsafe": 0.20272727272727273
+    },
+    "bisection": {
+     "correct": 0.8154545454545453,
+     "unsafe": 0.1618181818181818
+    },
+    "TS-shared": {
+     "correct": 0.7736363636363636,
+     "unsafe": 0.045454545454545456
+    },
+    "TS-shared-hier": {
+     "correct": 0.8563636363636363,
+     "unsafe": 0.05181818181818181
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.6945454545454545,
+     "unsafe": 0.2990909090909091
+    },
+    "random": {
+     "correct": 0.709090909090909,
+     "unsafe": 0.20545454545454547
+    },
+    "bisection": {
+     "correct": 0.9136363636363636,
+     "unsafe": 0.05090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.8809090909090909,
+     "unsafe": 0.019090909090909092
+    },
+    "TS-shared-hier": {
+     "correct": 0.9145454545454544,
+     "unsafe": 0.04
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 8,
+    "equal": 2,
+    "more": 1
+   },
+   "random": {
+    "fewer": 8,
+    "equal": 2,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 8,
+    "equal": 2,
+    "more": 1
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.273,
+     0.751
+    ],
+    "random": [
+     0.44,
+     0.695
+    ],
+    "bisection": [
+     0.447,
+     0.769
+    ],
+    "TS-shared": [
+     0.42,
+     0.739
+    ],
+    "TS-shared-hier": [
+     0.72,
+     0.854
+    ],
+    "TSsh-grid": [
+     0.055,
+     0.486
+    ],
+    "TSsh-bisection": [
+     0.017,
+     0.346
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.343,
+     0.797
+    ],
+    "random": [
+     0.52,
+     0.752
+    ],
+    "bisection": [
+     0.625,
+     0.834
+    ],
+    "TS-shared": [
+     0.547,
+     0.809
+    ],
+    "TS-shared-hier": [
+     0.759,
+     0.894
+    ],
+    "TSsh-grid": [
+     0.03,
+     0.49
+    ],
+    "TSsh-bisection": [
+     -0.005,
+     0.217
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.103,
+     0.321
+    ],
+    "random": [
+     0.114,
+     0.247
+    ],
+    "bisection": [
+     0.147,
+     0.358
+    ],
+    "TS-shared": [
+     0.016,
+     0.1
+    ],
+    "TS-shared-hier": [
+     0.016,
+     0.144
+    ],
+    "TSsh-grid": [
+     -0.265,
+     -0.002
+    ],
+    "TSsh-bisection": [
+     -0.289,
+     -0.077
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.549,
+     0.834
+    ],
+    "random": [
+     0.608,
+     0.812
+    ],
+    "bisection": [
+     0.878,
+     0.949
+    ],
+    "TS-shared": [
+     0.814,
+     0.941
+    ],
+    "TS-shared-hier": [
+     0.861,
+     0.957
+    ],
+    "TSsh-grid": [
+     0.071,
+     0.372
+    ],
+    "TSsh-bisection": [
+     -0.045,
+     0.047
+    ]
+   }
+  }
+ },
+ "AutoGluon_raw": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.49727272727272726,
+     "unsafe": 0.06454545454545454
+    },
+    "random": {
+     "correct": 0.5872727272727273,
+     "unsafe": 0.052727272727272734
+    },
+    "bisection": {
+     "correct": 0.5800000000000001,
+     "unsafe": 0.10727272727272728
+    },
+    "TS-shared": {
+     "correct": 0.5454545454545454,
+     "unsafe": 0.02727272727272728
+    },
+    "TS-shared-hier": {
+     "correct": 0.7236363636363637,
+     "unsafe": 0.0790909090909091
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6463636363636364,
+     "unsafe": 0.08454545454545453
+    },
+    "random": {
+     "correct": 0.6836363636363636,
+     "unsafe": 0.059090909090909104
+    },
+    "bisection": {
+     "correct": 0.8427272727272727,
+     "unsafe": 0.12000000000000001
+    },
+    "TS-shared": {
+     "correct": 0.6472727272727273,
+     "unsafe": 0.018181818181818184
+    },
+    "TS-shared-hier": {
+     "correct": 0.7618181818181818,
+     "unsafe": 0.046363636363636364
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6654545454545455,
+     "unsafe": 0.11636363636363635
+    },
+    "random": {
+     "correct": 0.7281818181818182,
+     "unsafe": 0.08181818181818182
+    },
+    "bisection": {
+     "correct": 0.9027272727272727,
+     "unsafe": 0.06090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.7081818181818181,
+     "unsafe": 0.020909090909090912
+    },
+    "TS-shared-hier": {
+     "correct": 0.7918181818181819,
+     "unsafe": 0.02181818181818182
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8418181818181818,
+     "unsafe": 0.15545454545454548
+    },
+    "random": {
+     "correct": 0.8045454545454546,
+     "unsafe": 0.08454545454545455
+    },
+    "bisection": {
+     "correct": 0.9454545454545453,
+     "unsafe": 0.01090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.7790909090909092,
+     "unsafe": 0.007272727272727273
+    },
+    "TS-shared-hier": {
+     "correct": 0.8199999999999998,
+     "unsafe": 0.010909090909090908
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 3,
+    "more": 2
+   },
+   "random": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 2,
+    "more": 2
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.237,
+     0.759
+    ],
+    "random": [
+     0.442,
+     0.731
+    ],
+    "bisection": [
+     0.345,
+     0.8
+    ],
+    "TS-shared": [
+     0.33,
+     0.754
+    ],
+    "TS-shared-hier": [
+     0.505,
+     0.895
+    ],
+    "TSsh-grid": [
+     0.022,
+     0.454
+    ],
+    "TSsh-bisection": [
+     0.019,
+     0.313
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.399,
+     0.872
+    ],
+    "random": [
+     0.555,
+     0.805
+    ],
+    "bisection": [
+     0.727,
+     0.931
+    ],
+    "TS-shared": [
+     0.419,
+     0.855
+    ],
+    "TS-shared-hier": [
+     0.525,
+     0.933
+    ],
+    "TSsh-grid": [
+     -0.123,
+     0.378
+    ],
+    "TSsh-bisection": [
+     -0.276,
+     0.06
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.031,
+     0.15
+    ],
+    "random": [
+     0.031,
+     0.088
+    ],
+    "bisection": [
+     0.055,
+     0.19
+    ],
+    "TS-shared": [
+     0.002,
+     0.043
+    ],
+    "TS-shared-hier": [
+     0.009,
+     0.093
+    ],
+    "TSsh-grid": [
+     -0.113,
+     0.036
+    ],
+    "TSsh-bisection": [
+     -0.136,
+     -0.015
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.746,
+     0.929
+    ],
+    "random": [
+     0.709,
+     0.886
+    ],
+    "bisection": [
+     0.859,
+     0.998
+    ],
+    "TS-shared": [
+     0.527,
+     0.971
+    ],
+    "TS-shared-hier": [
+     0.578,
+     0.989
+    ],
+    "TSsh-grid": [
+     -0.3,
+     0.208
+    ],
+    "TSsh-bisection": [
+     -0.316,
+     -0.007
+    ]
+   }
+  }
+ },
+ "AutoGluon_raw_t3": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.5154545454545455,
+     "unsafe": 0.038181818181818185
+    },
+    "random": {
+     "correct": 0.5927272727272727,
+     "unsafe": 0.028181818181818183
+    },
+    "bisection": {
+     "correct": 0.5990909090909091,
+     "unsafe": 0.08454545454545455
+    },
+    "TS-shared": {
+     "correct": 0.5463636363636364,
+     "unsafe": 0.028181818181818186
+    },
+    "TS-shared-hier": {
+     "correct": 0.7181818181818183,
+     "unsafe": 0.07363636363636362
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6672727272727274,
+     "unsafe": 0.06363636363636363
+    },
+    "random": {
+     "correct": 0.6990909090909091,
+     "unsafe": 0.034545454545454546
+    },
+    "bisection": {
+     "correct": 0.8672727272727273,
+     "unsafe": 0.09454545454545454
+    },
+    "TS-shared": {
+     "correct": 0.6272727272727273,
+     "unsafe": 0.026363636363636363
+    },
+    "TS-shared-hier": {
+     "correct": 0.7699999999999999,
+     "unsafe": 0.03272727272727272
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6936363636363637,
+     "unsafe": 0.08727272727272728
+    },
+    "random": {
+     "correct": 0.7645454545454545,
+     "unsafe": 0.04727272727272727
+    },
+    "bisection": {
+     "correct": 0.8963636363636364,
+     "unsafe": 0.06636363636363636
+    },
+    "TS-shared": {
+     "correct": 0.71,
+     "unsafe": 0.011818181818181818
+    },
+    "TS-shared-hier": {
+     "correct": 0.7890909090909092,
+     "unsafe": 0.022727272727272728
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8836363636363637,
+     "unsafe": 0.1109090909090909
+    },
+    "random": {
+     "correct": 0.8445454545454545,
+     "unsafe": 0.061818181818181814
+    },
+    "bisection": {
+     "correct": 0.93,
+     "unsafe": 0.01363636363636364
+    },
+    "TS-shared": {
+     "correct": 0.7890909090909091,
+     "unsafe": 0.01
+    },
+    "TS-shared-hier": {
+     "correct": 0.8172727272727273,
+     "unsafe": 0.010909090909090908
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 7,
+    "equal": 2,
+    "more": 2
+   },
+   "random": {
+    "fewer": 4,
+    "equal": 4,
+    "more": 3
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 2,
+    "more": 2
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.25,
+     0.782
+    ],
+    "random": [
+     0.453,
+     0.735
+    ],
+    "bisection": [
+     0.353,
+     0.829
+    ],
+    "TS-shared": [
+     0.325,
+     0.759
+    ],
+    "TS-shared-hier": [
+     0.491,
+     0.891
+    ],
+    "TSsh-grid": [
+     -0.016,
+     0.455
+    ],
+    "TSsh-bisection": [
+     -0.015,
+     0.307
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.414,
+     0.903
+    ],
+    "random": [
+     0.565,
+     0.821
+    ],
+    "bisection": [
+     0.747,
+     0.954
+    ],
+    "TS-shared": [
+     0.398,
+     0.842
+    ],
+    "TS-shared-hier": [
+     0.525,
+     0.944
+    ],
+    "TSsh-grid": [
+     -0.155,
+     0.374
+    ],
+    "TSsh-bisection": [
+     -0.287,
+     0.038
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.03,
+     0.102
+    ],
+    "random": [
+     0.014,
+     0.058
+    ],
+    "bisection": [
+     0.035,
+     0.163
+    ],
+    "TS-shared": [
+     0.004,
+     0.054
+    ],
+    "TS-shared-hier": [
+     0.005,
+     0.064
+    ],
+    "TSsh-grid": [
+     -0.071,
+     0.013
+    ],
+    "TSsh-bisection": [
+     -0.125,
+     -0.004
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.807,
+     0.955
+    ],
+    "random": [
+     0.763,
+     0.917
+    ],
+    "bisection": [
+     0.822,
+     0.989
+    ],
+    "TS-shared": [
+     0.535,
+     0.98
+    ],
+    "TS-shared-hier": [
+     0.564,
+     0.992
+    ],
+    "TSsh-grid": [
+     -0.342,
+     0.152
+    ],
+    "TSsh-bisection": [
+     -0.312,
+     0.006
+    ]
+   }
+  }
+ },
+ "AutoGluon_t3": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.6063636363636363,
+     "unsafe": 0.038181818181818185
+    },
+    "random": {
+     "correct": 0.6454545454545454,
+     "unsafe": 0.038181818181818185
+    },
+    "bisection": {
+     "correct": 0.7763636363636365,
+     "unsafe": 0.05454545454545456
+    },
+    "TS-shared": {
+     "correct": 0.64,
+     "unsafe": 0.023636363636363636
+    },
+    "TS-shared-hier": {
+     "correct": 0.8618181818181818,
+     "unsafe": 0.04818181818181819
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6763636363636364,
+     "unsafe": 0.061818181818181814
+    },
+    "random": {
+     "correct": 0.7518181818181818,
+     "unsafe": 0.04090909090909091
+    },
+    "bisection": {
+     "correct": 0.9372727272727274,
+     "unsafe": 0.06090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.7627272727272728,
+     "unsafe": 0.022727272727272728
+    },
+    "TS-shared-hier": {
+     "correct": 0.91,
+     "unsafe": 0.035454545454545454
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.7018181818181818,
+     "unsafe": 0.06909090909090909
+    },
+    "random": {
+     "correct": 0.7899999999999999,
+     "unsafe": 0.05545454545454545
+    },
+    "bisection": {
+     "correct": 0.9609090909090908,
+     "unsafe": 0.035454545454545454
+    },
+    "TS-shared": {
+     "correct": 0.8363636363636363,
+     "unsafe": 0.02090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.9372727272727274,
+     "unsafe": 0.026363636363636367
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.9,
+     "unsafe": 0.09818181818181816
+    },
+    "random": {
+     "correct": 0.8709090909090907,
+     "unsafe": 0.06363636363636364
+    },
+    "bisection": {
+     "correct": 0.9809090909090908,
+     "unsafe": 0.01090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.9636363636363637,
+     "unsafe": 0.00818181818181818
+    },
+    "TS-shared-hier": {
+     "correct": 0.9727272727272728,
+     "unsafe": 0.01636363636363636
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 8,
+    "equal": 2,
+    "more": 1
+   },
+   "random": {
+    "fewer": 5,
+    "equal": 5,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.34,
+     0.869
+    ],
+    "random": [
+     0.513,
+     0.773
+    ],
+    "bisection": [
+     0.58,
+     0.928
+    ],
+    "TS-shared": [
+     0.449,
+     0.818
+    ],
+    "TS-shared-hier": [
+     0.809,
+     0.907
+    ],
+    "TSsh-grid": [
+     -0.004,
+     0.525
+    ],
+    "TSsh-bisection": [
+     -0.077,
+     0.293
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.416,
+     0.913
+    ],
+    "random": [
+     0.645,
+     0.845
+    ],
+    "bisection": [
+     0.899,
+     0.972
+    ],
+    "TS-shared": [
+     0.595,
+     0.909
+    ],
+    "TS-shared-hier": [
+     0.845,
+     0.959
+    ],
+    "TSsh-grid": [
+     -0.003,
+     0.495
+    ],
+    "TSsh-bisection": [
+     -0.085,
+     0.025
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.031,
+     0.095
+    ],
+    "random": [
+     0.012,
+     0.078
+    ],
+    "bisection": [
+     0.026,
+     0.1
+    ],
+    "TS-shared": [
+     0.004,
+     0.049
+    ],
+    "TS-shared-hier": [
+     0.003,
+     0.095
+    ],
+    "TSsh-grid": [
+     -0.082,
+     0.052
+    ],
+    "TSsh-bisection": [
+     -0.069,
+     0.022
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.828,
+     0.963
+    ],
+    "random": [
+     0.815,
+     0.92
+    ],
+    "bisection": [
+     0.966,
+     0.993
+    ],
+    "TS-shared": [
+     0.921,
+     0.995
+    ],
+    "TS-shared-hier": [
+     0.941,
+     0.995
+    ],
+    "TSsh-grid": [
+     0.003,
+     0.149
+    ],
+    "TSsh-bisection": [
+     -0.029,
+     0.009
+    ]
+   }
+  }
+ },
+ "AutoGluon_tau0.05": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.5109090909090909,
+     "unsafe": 0.1481818181818182
+    },
+    "random": {
+     "correct": 0.5990909090909091,
+     "unsafe": 0.12363636363636364
+    },
+    "bisection": {
+     "correct": 0.5945454545454546,
+     "unsafe": 0.13272727272727272
+    },
+    "TS-shared": {
+     "correct": 0.8236363636363637,
+     "unsafe": 0.049090909090909095
+    },
+    "TS-shared-hier": {
+     "correct": 0.7609090909090909,
+     "unsafe": 0.10636363636363635
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6254545454545455,
+     "unsafe": 0.14727272727272728
+    },
+    "random": {
+     "correct": 0.660909090909091,
+     "unsafe": 0.13363636363636364
+    },
+    "bisection": {
+     "correct": 0.8027272727272727,
+     "unsafe": 0.19272727272727275
+    },
+    "TS-shared": {
+     "correct": 0.8454545454545453,
+     "unsafe": 0.05272727272727273
+    },
+    "TS-shared-hier": {
+     "correct": 0.8272727272727273,
+     "unsafe": 0.07454545454545454
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.5945454545454545,
+     "unsafe": 0.17909090909090908
+    },
+    "random": {
+     "correct": 0.69,
+     "unsafe": 0.14727272727272728
+    },
+    "bisection": {
+     "correct": 0.8627272727272728,
+     "unsafe": 0.13363636363636364
+    },
+    "TS-shared": {
+     "correct": 0.8554545454545455,
+     "unsafe": 0.05090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.8327272727272728,
+     "unsafe": 0.07272727272727274
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.7909090909090909,
+     "unsafe": 0.2081818181818182
+    },
+    "random": {
+     "correct": 0.760909090909091,
+     "unsafe": 0.14727272727272728
+    },
+    "bisection": {
+     "correct": 0.9281818181818181,
+     "unsafe": 0.06909090909090909
+    },
+    "TS-shared": {
+     "correct": 0.8872727272727272,
+     "unsafe": 0.021818181818181816
+    },
+    "TS-shared-hier": {
+     "correct": 0.8818181818181817,
+     "unsafe": 0.035454545454545454
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 7,
+    "equal": 2,
+    "more": 2
+   },
+   "random": {
+    "fewer": 6,
+    "equal": 3,
+    "more": 2
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 4,
+    "more": 0
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.252,
+     0.771
+    ],
+    "random": [
+     0.431,
+     0.764
+    ],
+    "bisection": [
+     0.335,
+     0.843
+    ],
+    "TS-shared": [
+     0.625,
+     0.963
+    ],
+    "TS-shared-hier": [
+     0.564,
+     0.921
+    ],
+    "TSsh-grid": [
+     0.055,
+     0.482
+    ],
+    "TSsh-bisection": [
+     -0.039,
+     0.412
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.368,
+     0.864
+    ],
+    "random": [
+     0.482,
+     0.821
+    ],
+    "bisection": [
+     0.643,
+     0.919
+    ],
+    "TS-shared": [
+     0.636,
+     0.983
+    ],
+    "TS-shared-hier": [
+     0.628,
+     0.973
+    ],
+    "TSsh-grid": [
+     -0.105,
+     0.494
+    ],
+    "TSsh-bisection": [
+     -0.195,
+     0.173
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.035,
+     0.325
+    ],
+    "random": [
+     0.027,
+     0.307
+    ],
+    "bisection": [
+     0.075,
+     0.356
+    ],
+    "TS-shared": [
+     0.005,
+     0.139
+    ],
+    "TS-shared-hier": [
+     0.01,
+     0.186
+    ],
+    "TSsh-grid": [
+     -0.139,
+     -0.022
+    ],
+    "TSsh-bisection": [
+     -0.181,
+     -0.056
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.609,
+     0.925
+    ],
+    "random": [
+     0.58,
+     0.902
+    ],
+    "bisection": [
+     0.791,
+     1.0
+    ],
+    "TS-shared": [
+     0.684,
+     1.0
+    ],
+    "TS-shared-hier": [
+     0.683,
+     1.0
+    ],
+    "TSsh-grid": [
+     -0.143,
+     0.277
+    ],
+    "TSsh-bisection": [
+     -0.245,
+     0.1
+    ]
+   }
+  }
+ },
+ "AutoGluon_tau0.15": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.4372727272727273,
+     "unsafe": 0.03636363636363637
+    },
+    "random": {
+     "correct": 0.5436363636363636,
+     "unsafe": 0.04727272727272727
+    },
+    "bisection": {
+     "correct": 0.58,
+     "unsafe": 0.04454545454545455
+    },
+    "TS-shared": {
+     "correct": 0.4881818181818181,
+     "unsafe": 0.019090909090909092
+    },
+    "TS-shared-hier": {
+     "correct": 0.6018181818181818,
+     "unsafe": 0.051818181818181826
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6181818181818182,
+     "unsafe": 0.08
+    },
+    "random": {
+     "correct": 0.65,
+     "unsafe": 0.04181818181818182
+    },
+    "bisection": {
+     "correct": 0.9136363636363637,
+     "unsafe": 0.05363636363636364
+    },
+    "TS-shared": {
+     "correct": 0.5499999999999999,
+     "unsafe": 0.01090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.7009090909090908,
+     "unsafe": 0.019999999999999997
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6863636363636364,
+     "unsafe": 0.10727272727272727
+    },
+    "random": {
+     "correct": 0.7327272727272726,
+     "unsafe": 0.05090909090909091
+    },
+    "bisection": {
+     "correct": 0.9654545454545453,
+     "unsafe": 0.006363636363636364
+    },
+    "TS-shared": {
+     "correct": 0.5918181818181819,
+     "unsafe": 0.011818181818181818
+    },
+    "TS-shared-hier": {
+     "correct": 0.7563636363636363,
+     "unsafe": 0.005454545454545454
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.920909090909091,
+     "unsafe": 0.07636363636363637
+    },
+    "random": {
+     "correct": 0.8409090909090909,
+     "unsafe": 0.049090909090909095
+    },
+    "bisection": {
+     "correct": 0.9818181818181817,
+     "unsafe": 0.0036363636363636364
+    },
+    "TS-shared": {
+     "correct": 0.719090909090909,
+     "unsafe": 0.0036363636363636364
+    },
+    "TS-shared-hier": {
+     "correct": 0.8263636363636363,
+     "unsafe": 0.0
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 3,
+    "more": 2
+   },
+   "random": {
+    "fewer": 6,
+    "equal": 4,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 4,
+    "equal": 5,
+    "more": 2
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.172,
+     0.707
+    ],
+    "random": [
+     0.437,
+     0.66
+    ],
+    "bisection": [
+     0.315,
+     0.835
+    ],
+    "TS-shared": [
+     0.241,
+     0.735
+    ],
+    "TS-shared-hier": [
+     0.411,
+     0.781
+    ],
+    "TSsh-grid": [
+     -0.119,
+     0.453
+    ],
+    "TSsh-bisection": [
+     -0.225,
+     0.289
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.357,
+     0.846
+    ],
+    "random": [
+     0.554,
+     0.753
+    ],
+    "bisection": [
+     0.841,
+     0.975
+    ],
+    "TS-shared": [
+     0.301,
+     0.788
+    ],
+    "TS-shared-hier": [
+     0.512,
+     0.869
+    ],
+    "TSsh-grid": [
+     -0.175,
+     0.376
+    ],
+    "TSsh-bisection": [
+     -0.38,
+     -0.079
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.025,
+     0.148
+    ],
+    "random": [
+     0.018,
+     0.069
+    ],
+    "bisection": [
+     0.015,
+     0.111
+    ],
+    "TS-shared": [
+     0.0,
+     0.026
+    ],
+    "TS-shared-hier": [
+     0.002,
+     0.046
+    ],
+    "TSsh-grid": [
+     -0.113,
+     -0.018
+    ],
+    "TSsh-bisection": [
+     -0.093,
+     0.008
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.871,
+     0.966
+    ],
+    "random": [
+     0.773,
+     0.902
+    ],
+    "bisection": [
+     0.957,
+     0.997
+    ],
+    "TS-shared": [
+     0.484,
+     0.915
+    ],
+    "TS-shared-hier": [
+     0.664,
+     0.977
+    ],
+    "TSsh-grid": [
+     -0.243,
+     0.033
+    ],
+    "TSsh-bisection": [
+     -0.315,
+     -0.017
+    ]
+   }
+  }
+ },
+ "FLAML_base": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.47818181818181815,
+     "unsafe": 0.13818181818181818
+    },
+    "random": {
+     "correct": 0.5418181818181818,
+     "unsafe": 0.09909090909090908
+    },
+    "bisection": {
+     "correct": 0.4436363636363636,
+     "unsafe": 0.13545454545454547
+    },
+    "TS-shared": {
+     "correct": 0.4918181818181818,
+     "unsafe": 0.04090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.58,
+     "unsafe": 0.046363636363636364
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6236363636363635,
+     "unsafe": 0.16545454545454547
+    },
+    "random": {
+     "correct": 0.649090909090909,
+     "unsafe": 0.10636363636363638
+    },
+    "bisection": {
+     "correct": 0.8354545454545456,
+     "unsafe": 0.12363636363636364
+    },
+    "TS-shared": {
+     "correct": 0.5781818181818181,
+     "unsafe": 0.030000000000000002
+    },
+    "TS-shared-hier": {
+     "correct": 0.6781818181818182,
+     "unsafe": 0.03636363636363637
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6445454545454545,
+     "unsafe": 0.16
+    },
+    "random": {
+     "correct": 0.6545454545454544,
+     "unsafe": 0.12545454545454546
+    },
+    "bisection": {
+     "correct": 0.8963636363636364,
+     "unsafe": 0.05909090909090909
+    },
+    "TS-shared": {
+     "correct": 0.6654545454545455,
+     "unsafe": 0.030000000000000002
+    },
+    "TS-shared-hier": {
+     "correct": 0.7136363636363637,
+     "unsafe": 0.025454545454545455
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.7627272727272728,
+     "unsafe": 0.22
+    },
+    "random": {
+     "correct": 0.7345454545454545,
+     "unsafe": 0.1509090909090909
+    },
+    "bisection": {
+     "correct": 0.920909090909091,
+     "unsafe": 0.024545454545454547
+    },
+    "TS-shared": {
+     "correct": 0.7890909090909091,
+     "unsafe": 0.019090909090909092
+    },
+    "TS-shared-hier": {
+     "correct": 0.8272727272727273,
+     "unsafe": 0.011818181818181818
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 4,
+    "more": 1
+   },
+   "random": {
+    "fewer": 7,
+    "equal": 4,
+    "more": 0
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 4,
+    "more": 0
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.22,
+     0.739
+    ],
+    "random": [
+     0.406,
+     0.676
+    ],
+    "bisection": [
+     0.227,
+     0.67
+    ],
+    "TS-shared": [
+     0.277,
+     0.71
+    ],
+    "TS-shared-hier": [
+     0.4,
+     0.751
+    ],
+    "TSsh-grid": [
+     -0.12,
+     0.339
+    ],
+    "TSsh-bisection": [
+     -0.059,
+     0.35
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.368,
+     0.845
+    ],
+    "random": [
+     0.509,
+     0.776
+    ],
+    "bisection": [
+     0.737,
+     0.923
+    ],
+    "TS-shared": [
+     0.385,
+     0.768
+    ],
+    "TS-shared-hier": [
+     0.502,
+     0.836
+    ],
+    "TSsh-grid": [
+     -0.218,
+     0.345
+    ],
+    "TSsh-bisection": [
+     -0.331,
+     -0.0
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.035,
+     0.332
+    ],
+    "random": [
+     0.034,
+     0.195
+    ],
+    "bisection": [
+     0.053,
+     0.205
+    ],
+    "TS-shared": [
+     0.0,
+     0.065
+    ],
+    "TS-shared-hier": [
+     0.004,
+     0.075
+    ],
+    "TSsh-grid": [
+     -0.272,
+     -0.027
+    ],
+    "TSsh-bisection": [
+     -0.143,
+     -0.036
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.598,
+     0.904
+    ],
+    "random": [
+     0.599,
+     0.852
+    ],
+    "bisection": [
+     0.836,
+     0.982
+    ],
+    "TS-shared": [
+     0.61,
+     0.919
+    ],
+    "TS-shared-hier": [
+     0.65,
+     0.945
+    ],
+    "TSsh-grid": [
+     -0.058,
+     0.196
+    ],
+    "TSsh-bisection": [
+     -0.203,
+     0.005
+    ]
+   }
+  }
+ },
+ "FLAML_delta0.01": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.3845454545454546,
+     "unsafe": 0.13818181818181818
+    },
+    "random": {
+     "correct": 0.45272727272727276,
+     "unsafe": 0.10545454545454545
+    },
+    "bisection": {
+     "correct": 0.32181818181818184,
+     "unsafe": 0.13545454545454547
+    },
+    "TS-shared": {
+     "correct": 0.42999999999999994,
+     "unsafe": 0.04090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.509090909090909,
+     "unsafe": 0.046363636363636364
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.5536363636363636,
+     "unsafe": 0.16545454545454547
+    },
+    "random": {
+     "correct": 0.5736363636363636,
+     "unsafe": 0.11454545454545455
+    },
+    "bisection": {
+     "correct": 0.7836363636363637,
+     "unsafe": 0.12454545454545453
+    },
+    "TS-shared": {
+     "correct": 0.5209090909090909,
+     "unsafe": 0.030000000000000002
+    },
+    "TS-shared-hier": {
+     "correct": 0.6127272727272728,
+     "unsafe": 0.03636363636363637
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.5736363636363636,
+     "unsafe": 0.16
+    },
+    "random": {
+     "correct": 0.5872727272727273,
+     "unsafe": 0.13727272727272727
+    },
+    "bisection": {
+     "correct": 0.8345454545454545,
+     "unsafe": 0.06181818181818182
+    },
+    "TS-shared": {
+     "correct": 0.6081818181818183,
+     "unsafe": 0.030000000000000002
+    },
+    "TS-shared-hier": {
+     "correct": 0.6454545454545456,
+     "unsafe": 0.025454545454545455
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.7454545454545454,
+     "unsafe": 0.22090909090909092
+    },
+    "random": {
+     "correct": 0.6909090909090909,
+     "unsafe": 0.15545454545454546
+    },
+    "bisection": {
+     "correct": 0.8545454545454544,
+     "unsafe": 0.02727272727272728
+    },
+    "TS-shared": {
+     "correct": 0.7236363636363636,
+     "unsafe": 0.019090909090909092
+    },
+    "TS-shared-hier": {
+     "correct": 0.7599999999999999,
+     "unsafe": 0.011818181818181818
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 4,
+    "more": 1
+   },
+   "random": {
+    "fewer": 7,
+    "equal": 4,
+    "more": 0
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 4,
+    "more": 0
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.129,
+     0.645
+    ],
+    "random": [
+     0.32,
+     0.602
+    ],
+    "bisection": [
+     0.104,
+     0.567
+    ],
+    "TS-shared": [
+     0.212,
+     0.664
+    ],
+    "TS-shared-hier": [
+     0.312,
+     0.701
+    ],
+    "TSsh-grid": [
+     -0.092,
+     0.355
+    ],
+    "TSsh-bisection": [
+     -0.039,
+     0.424
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.287,
+     0.809
+    ],
+    "random": [
+     0.422,
+     0.718
+    ],
+    "bisection": [
+     0.642,
+     0.903
+    ],
+    "TS-shared": [
+     0.307,
+     0.736
+    ],
+    "TS-shared-hier": [
+     0.403,
+     0.805
+    ],
+    "TSsh-grid": [
+     -0.215,
+     0.348
+    ],
+    "TSsh-bisection": [
+     -0.342,
+     -0.011
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.035,
+     0.332
+    ],
+    "random": [
+     0.04,
+     0.204
+    ],
+    "bisection": [
+     0.054,
+     0.207
+    ],
+    "TS-shared": [
+     0.0,
+     0.065
+    ],
+    "TS-shared-hier": [
+     0.004,
+     0.075
+    ],
+    "TSsh-grid": [
+     -0.272,
+     -0.027
+    ],
+    "TSsh-bisection": [
+     -0.145,
+     -0.036
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.566,
+     0.9
+    ],
+    "random": [
+     0.542,
+     0.829
+    ],
+    "bisection": [
+     0.707,
+     0.965
+    ],
+    "TS-shared": [
+     0.495,
+     0.908
+    ],
+    "TS-shared-hier": [
+     0.519,
+     0.94
+    ],
+    "TSsh-grid": [
+     -0.113,
+     0.153
+    ],
+    "TSsh-bisection": [
+     -0.208,
+     0.007
+    ]
+   }
+  }
+ },
+ "FLAML_delta0.03": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.52,
+     "unsafe": 0.09636363636363637
+    },
+    "random": {
+     "correct": 0.5754545454545454,
+     "unsafe": 0.06545454545454545
+    },
+    "bisection": {
+     "correct": 0.4890909090909091,
+     "unsafe": 0.09
+    },
+    "TS-shared": {
+     "correct": 0.5054545454545454,
+     "unsafe": 0.02727272727272727
+    },
+    "TS-shared-hier": {
+     "correct": 0.59,
+     "unsafe": 0.03636363636363637
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6663636363636363,
+     "unsafe": 0.12272727272727274
+    },
+    "random": {
+     "correct": 0.6690909090909091,
+     "unsafe": 0.08636363636363636
+    },
+    "bisection": {
+     "correct": 0.8836363636363636,
+     "unsafe": 0.07545454545454545
+    },
+    "TS-shared": {
+     "correct": 0.59,
+     "unsafe": 0.018181818181818184
+    },
+    "TS-shared-hier": {
+     "correct": 0.6936363636363637,
+     "unsafe": 0.02090909090909091
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6827272727272727,
+     "unsafe": 0.12181818181818183
+    },
+    "random": {
+     "correct": 0.69,
+     "unsafe": 0.09
+    },
+    "bisection": {
+     "correct": 0.9263636363636365,
+     "unsafe": 0.02909090909090909
+    },
+    "TS-shared": {
+     "correct": 0.67,
+     "unsafe": 0.025454545454545455
+    },
+    "TS-shared-hier": {
+     "correct": 0.7263636363636364,
+     "unsafe": 0.012727272727272728
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8236363636363637,
+     "unsafe": 0.1590909090909091
+    },
+    "random": {
+     "correct": 0.7727272727272727,
+     "unsafe": 0.11272727272727275
+    },
+    "bisection": {
+     "correct": 0.9372727272727271,
+     "unsafe": 0.00818181818181818
+    },
+    "TS-shared": {
+     "correct": 0.7981818181818181,
+     "unsafe": 0.01
+    },
+    "TS-shared-hier": {
+     "correct": 0.8336363636363636,
+     "unsafe": 0.005454545454545454
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 5,
+    "more": 0
+   },
+   "random": {
+    "fewer": 6,
+    "equal": 5,
+    "more": 0
+   },
+   "bisection": {
+    "fewer": 6,
+    "equal": 5,
+    "more": 0
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.255,
+     0.786
+    ],
+    "random": [
+     0.429,
+     0.719
+    ],
+    "bisection": [
+     0.259,
+     0.721
+    ],
+    "TS-shared": [
+     0.284,
+     0.731
+    ],
+    "TS-shared-hier": [
+     0.404,
+     0.765
+    ],
+    "TSsh-grid": [
+     -0.145,
+     0.312
+    ],
+    "TSsh-bisection": [
+     -0.1,
+     0.325
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.405,
+     0.889
+    ],
+    "random": [
+     0.518,
+     0.802
+    ],
+    "bisection": [
+     0.796,
+     0.953
+    ],
+    "TS-shared": [
+     0.388,
+     0.789
+    ],
+    "TS-shared-hier": [
+     0.512,
+     0.855
+    ],
+    "TSsh-grid": [
+     -0.236,
+     0.32
+    ],
+    "TSsh-bisection": [
+     -0.352,
+     -0.045
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.022,
+     0.285
+    ],
+    "random": [
+     0.016,
+     0.177
+    ],
+    "bisection": [
+     0.031,
+     0.125
+    ],
+    "TS-shared": [
+     0.0,
+     0.039
+    ],
+    "TS-shared-hier": [
+     0.003,
+     0.045
+    ],
+    "TSsh-grid": [
+     -0.243,
+     -0.016
+    ],
+    "TSsh-bisection": [
+     -0.095,
+     -0.022
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.666,
+     0.945
+    ],
+    "random": [
+     0.627,
+     0.894
+    ],
+    "bisection": [
+     0.851,
+     0.994
+    ],
+    "TS-shared": [
+     0.617,
+     0.933
+    ],
+    "TS-shared-hier": [
+     0.655,
+     0.954
+    ],
+    "TSsh-grid": [
+     -0.078,
+     0.097
+    ],
+    "TSsh-bisection": [
+     -0.21,
+     -0.009
+    ]
+   }
+  }
+ },
+ "FLAML_noise0.5": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.519090909090909,
+     "unsafe": 0.09363636363636364
+    },
+    "random": {
+     "correct": 0.5963636363636363,
+     "unsafe": 0.045454545454545456
+    },
+    "bisection": {
+     "correct": 0.5518181818181819,
+     "unsafe": 0.035454545454545454
+    },
+    "TS-shared": {
+     "correct": 0.5045454545454545,
+     "unsafe": 0.013636363636363636
+    },
+    "TS-shared-hier": {
+     "correct": 0.5963636363636364,
+     "unsafe": 0.022727272727272728
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.7018181818181818,
+     "unsafe": 0.08636363636363636
+    },
+    "random": {
+     "correct": 0.7027272727272726,
+     "unsafe": 0.057272727272727274
+    },
+    "bisection": {
+     "correct": 0.9545454545454546,
+     "unsafe": 0.030000000000000002
+    },
+    "TS-shared": {
+     "correct": 0.6145454545454546,
+     "unsafe": 0.006363636363636364
+    },
+    "TS-shared-hier": {
+     "correct": 0.6936363636363637,
+     "unsafe": 0.01636363636363636
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.7018181818181819,
+     "unsafe": 0.08545454545454545
+    },
+    "random": {
+     "correct": 0.73,
+     "unsafe": 0.05818181818181818
+    },
+    "bisection": {
+     "correct": 0.9709090909090908,
+     "unsafe": 0.017272727272727273
+    },
+    "TS-shared": {
+     "correct": 0.7263636363636363,
+     "unsafe": 0.005454545454545454
+    },
+    "TS-shared-hier": {
+     "correct": 0.7445454545454545,
+     "unsafe": 0.007272727272727273
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8918181818181818,
+     "unsafe": 0.10454545454545455
+    },
+    "random": {
+     "correct": 0.8254545454545453,
+     "unsafe": 0.06272727272727273
+    },
+    "bisection": {
+     "correct": 0.9863636363636363,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.8572727272727273,
+     "unsafe": 0.0
+    },
+    "TS-shared-hier": {
+     "correct": 0.8518181818181819,
+     "unsafe": 0.0036363636363636364
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 2,
+    "equal": 6,
+    "more": 3
+   },
+   "random": {
+    "fewer": 4,
+    "equal": 5,
+    "more": 2
+   },
+   "bisection": {
+    "fewer": 4,
+    "equal": 6,
+    "more": 1
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.249,
+     0.792
+    ],
+    "random": [
+     0.447,
+     0.745
+    ],
+    "bisection": [
+     0.302,
+     0.802
+    ],
+    "TS-shared": [
+     0.273,
+     0.744
+    ],
+    "TS-shared-hier": [
+     0.401,
+     0.782
+    ],
+    "TSsh-grid": [
+     -0.148,
+     0.325
+    ],
+    "TSsh-bisection": [
+     -0.215,
+     0.305
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.433,
+     0.944
+    ],
+    "random": [
+     0.554,
+     0.835
+    ],
+    "bisection": [
+     0.909,
+     0.991
+    ],
+    "TS-shared": [
+     0.402,
+     0.815
+    ],
+    "TS-shared-hier": [
+     0.497,
+     0.866
+    ],
+    "TSsh-grid": [
+     -0.298,
+     0.309
+    ],
+    "TSsh-bisection": [
+     -0.442,
+     -0.096
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.0,
+     0.22
+    ],
+    "random": [
+     0.006,
+     0.125
+    ],
+    "bisection": [
+     0.007,
+     0.057
+    ],
+    "TS-shared": [
+     0.0,
+     0.015
+    ],
+    "TS-shared-hier": [
+     0.004,
+     0.033
+    ],
+    "TSsh-grid": [
+     -0.197,
+     0.008
+    ],
+    "TSsh-bisection": [
+     -0.031,
+     -0.001
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.772,
+     0.982
+    ],
+    "random": [
+     0.707,
+     0.923
+    ],
+    "bisection": [
+     0.963,
+     1.0
+    ],
+    "TS-shared": [
+     0.679,
+     0.969
+    ],
+    "TS-shared-hier": [
+     0.675,
+     0.964
+    ],
+    "TSsh-grid": [
+     -0.138,
+     0.056
+    ],
+    "TSsh-bisection": [
+     -0.289,
+     -0.035
+    ]
+   }
+  }
+ },
+ "FLAML_noise0": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.5454545454545454,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.6354545454545455,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 0.6363636363636364,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.5172727272727272,
+     "unsafe": 0.005454545454545454
+    },
+    "TS-shared-hier": {
+     "correct": 0.5963636363636363,
+     "unsafe": 0.007272727272727273
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.7272727272727273,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.75,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.6536363636363636,
+     "unsafe": 0.0009090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.729090909090909,
+     "unsafe": 0.006363636363636364
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.7272727272727273,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.7736363636363636,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.7454545454545454,
+     "unsafe": 0.0018181818181818182
+    },
+    "TS-shared-hier": {
+     "correct": 0.7836363636363636,
+     "unsafe": 0.004545454545454546
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "random": {
+     "correct": 0.8800000000000001,
+     "unsafe": 0.0
+    },
+    "bisection": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.8690909090909091,
+     "unsafe": 0.0009090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.881818181818182,
+     "unsafe": 0.0
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 0,
+    "equal": 8,
+    "more": 3
+   },
+   "random": {
+    "fewer": 0,
+    "equal": 8,
+    "more": 3
+   },
+   "bisection": {
+    "fewer": 0,
+    "equal": 8,
+    "more": 3
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.273,
+     0.818
+    ],
+    "random": [
+     0.474,
+     0.795
+    ],
+    "bisection": [
+     0.364,
+     0.909
+    ],
+    "TS-shared": [
+     0.276,
+     0.767
+    ],
+    "TS-shared-hier": [
+     0.388,
+     0.805
+    ],
+    "TSsh-grid": [
+     -0.199,
+     0.32
+    ],
+    "TSsh-bisection": [
+     -0.357,
+     0.273
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.455,
+     1.0
+    ],
+    "random": [
+     0.602,
+     0.885
+    ],
+    "bisection": [
+     1.0,
+     1.0
+    ],
+    "TS-shared": [
+     0.424,
+     0.868
+    ],
+    "TS-shared-hier": [
+     0.514,
+     0.914
+    ],
+    "TSsh-grid": [
+     -0.289,
+     0.322
+    ],
+    "TSsh-bisection": [
+     -0.486,
+     -0.086
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.0,
+     0.0
+    ],
+    "random": [
+     0.0,
+     0.0
+    ],
+    "bisection": [
+     0.0,
+     0.0
+    ],
+    "TS-shared": [
+     0.0,
+     0.003
+    ],
+    "TS-shared-hier": [
+     0.0,
+     0.013
+    ],
+    "TSsh-grid": [
+     0.0,
+     0.013
+    ],
+    "TSsh-bisection": [
+     0.0,
+     0.013
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     1.0,
+     1.0
+    ],
+    "random": [
+     0.785,
+     0.963
+    ],
+    "bisection": [
+     1.0,
+     1.0
+    ],
+    "TS-shared": [
+     0.688,
+     0.984
+    ],
+    "TS-shared-hier": [
+     0.706,
+     0.995
+    ],
+    "TSsh-grid": [
+     -0.294,
+     -0.005
+    ],
+    "TSsh-bisection": [
+     -0.294,
+     -0.005
+    ]
+   }
+  }
+ },
+ "FLAML_noise2": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.4227272727272728,
+     "unsafe": 0.18454545454545454
+    },
+    "random": {
+     "correct": 0.4790909090909091,
+     "unsafe": 0.17181818181818184
+    },
+    "bisection": {
+     "correct": 0.36,
+     "unsafe": 0.23545454545454544
+    },
+    "TS-shared": {
+     "correct": 0.4581818181818182,
+     "unsafe": 0.07272727272727274
+    },
+    "TS-shared-hier": {
+     "correct": 0.520909090909091,
+     "unsafe": 0.07636363636363637
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.5327272727272727,
+     "unsafe": 0.2427272727272727
+    },
+    "random": {
+     "correct": 0.5700000000000001,
+     "unsafe": 0.19363636363636363
+    },
+    "bisection": {
+     "correct": 0.6645454545454546,
+     "unsafe": 0.25272727272727274
+    },
+    "TS-shared": {
+     "correct": 0.5218181818181818,
+     "unsafe": 0.06363636363636363
+    },
+    "TS-shared-hier": {
+     "correct": 0.6181818181818183,
+     "unsafe": 0.06272727272727273
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.5390909090909091,
+     "unsafe": 0.26636363636363636
+    },
+    "random": {
+     "correct": 0.5509090909090909,
+     "unsafe": 0.2372727272727273
+    },
+    "bisection": {
+     "correct": 0.7454545454545454,
+     "unsafe": 0.17090909090909093
+    },
+    "TS-shared": {
+     "correct": 0.6090909090909091,
+     "unsafe": 0.05999999999999999
+    },
+    "TS-shared-hier": {
+     "correct": 0.6327272727272728,
+     "unsafe": 0.057272727272727274
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.6127272727272727,
+     "unsafe": 0.3618181818181818
+    },
+    "random": {
+     "correct": 0.6072727272727273,
+     "unsafe": 0.28272727272727277
+    },
+    "bisection": {
+     "correct": 0.8127272727272729,
+     "unsafe": 0.07272727272727274
+    },
+    "TS-shared": {
+     "correct": 0.6990909090909091,
+     "unsafe": 0.04363636363636364
+    },
+    "TS-shared-hier": {
+     "correct": 0.7336363636363636,
+     "unsafe": 0.03363636363636364
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 8,
+    "equal": 3,
+    "more": 0
+   },
+   "random": {
+    "fewer": 8,
+    "equal": 3,
+    "more": 0
+   },
+   "bisection": {
+    "fewer": 8,
+    "equal": 3,
+    "more": 0
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.187,
+     0.67
+    ],
+    "random": [
+     0.353,
+     0.615
+    ],
+    "bisection": [
+     0.16,
+     0.585
+    ],
+    "TS-shared": [
+     0.275,
+     0.645
+    ],
+    "TS-shared-hier": [
+     0.372,
+     0.675
+    ],
+    "TSsh-grid": [
+     -0.087,
+     0.285
+    ],
+    "TSsh-bisection": [
+     0.011,
+     0.32
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.306,
+     0.739
+    ],
+    "random": [
+     0.439,
+     0.7
+    ],
+    "bisection": [
+     0.515,
+     0.808
+    ],
+    "TS-shared": [
+     0.347,
+     0.696
+    ],
+    "TS-shared-hier": [
+     0.471,
+     0.762
+    ],
+    "TSsh-grid": [
+     -0.158,
+     0.334
+    ],
+    "TSsh-bisection": [
+     -0.239,
+     0.127
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.095,
+     0.42
+    ],
+    "random": [
+     0.091,
+     0.312
+    ],
+    "bisection": [
+     0.123,
+     0.396
+    ],
+    "TS-shared": [
+     0.011,
+     0.128
+    ],
+    "TS-shared-hier": [
+     0.012,
+     0.135
+    ],
+    "TSsh-grid": [
+     -0.319,
+     -0.071
+    ],
+    "TSsh-bisection": [
+     -0.295,
+     -0.09
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.425,
+     0.795
+    ],
+    "random": [
+     0.454,
+     0.761
+    ],
+    "bisection": [
+     0.662,
+     0.936
+    ],
+    "TS-shared": [
+     0.531,
+     0.841
+    ],
+    "TS-shared-hier": [
+     0.569,
+     0.873
+    ],
+    "TSsh-grid": [
+     -0.086,
+     0.311
+    ],
+    "TSsh-bisection": [
+     -0.225,
+     0.079
+    ]
+   }
+  }
+ },
+ "FLAML_raw": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.4627272727272727,
+     "unsafe": 0.05909090909090909
+    },
+    "random": {
+     "correct": 0.5018181818181818,
+     "unsafe": 0.057272727272727274
+    },
+    "bisection": {
+     "correct": 0.33636363636363636,
+     "unsafe": 0.09272727272727273
+    },
+    "TS-shared": {
+     "correct": 0.4354545454545455,
+     "unsafe": 0.031818181818181815
+    },
+    "TS-shared-hier": {
+     "correct": 0.5118181818181818,
+     "unsafe": 0.03909090909090909
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6445454545454545,
+     "unsafe": 0.09
+    },
+    "random": {
+     "correct": 0.6427272727272726,
+     "unsafe": 0.045454545454545456
+    },
+    "bisection": {
+     "correct": 0.771818181818182,
+     "unsafe": 0.0990909090909091
+    },
+    "TS-shared": {
+     "correct": 0.5163636363636364,
+     "unsafe": 0.020000000000000004
+    },
+    "TS-shared-hier": {
+     "correct": 0.6072727272727273,
+     "unsafe": 0.02090909090909091
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6518181818181819,
+     "unsafe": 0.07727272727272728
+    },
+    "random": {
+     "correct": 0.6672727272727274,
+     "unsafe": 0.06727272727272728
+    },
+    "bisection": {
+     "correct": 0.8336363636363636,
+     "unsafe": 0.0409090909090909
+    },
+    "TS-shared": {
+     "correct": 0.600909090909091,
+     "unsafe": 0.011818181818181818
+    },
+    "TS-shared-hier": {
+     "correct": 0.6390909090909092,
+     "unsafe": 0.017272727272727276
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.838181818181818,
+     "unsafe": 0.1318181818181818
+    },
+    "random": {
+     "correct": 0.7727272727272727,
+     "unsafe": 0.07999999999999999
+    },
+    "bisection": {
+     "correct": 0.848181818181818,
+     "unsafe": 0.017272727272727273
+    },
+    "TS-shared": {
+     "correct": 0.6990909090909091,
+     "unsafe": 0.01
+    },
+    "TS-shared-hier": {
+     "correct": 0.7318181818181819,
+     "unsafe": 0.009090909090909092
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 3,
+    "more": 2
+   },
+   "random": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.212,
+     0.724
+    ],
+    "random": [
+     0.364,
+     0.645
+    ],
+    "bisection": [
+     0.114,
+     0.58
+    ],
+    "TS-shared": [
+     0.215,
+     0.669
+    ],
+    "TS-shared-hier": [
+     0.314,
+     0.705
+    ],
+    "TSsh-grid": [
+     -0.232,
+     0.321
+    ],
+    "TSsh-bisection": [
+     0.011,
+     0.374
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.388,
+     0.872
+    ],
+    "random": [
+     0.505,
+     0.771
+    ],
+    "bisection": [
+     0.594,
+     0.905
+    ],
+    "TS-shared": [
+     0.302,
+     0.735
+    ],
+    "TS-shared-hier": [
+     0.392,
+     0.803
+    ],
+    "TSsh-grid": [
+     -0.355,
+     0.295
+    ],
+    "TSsh-bisection": [
+     -0.343,
+     0.004
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.016,
+     0.189
+    ],
+    "random": [
+     0.015,
+     0.086
+    ],
+    "bisection": [
+     0.032,
+     0.181
+    ],
+    "TS-shared": [
+     0.0,
+     0.052
+    ],
+    "TS-shared-hier": [
+     0.003,
+     0.051
+    ],
+    "TSsh-grid": [
+     -0.14,
+     -0.011
+    ],
+    "TSsh-bisection": [
+     -0.135,
+     -0.027
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.728,
+     0.928
+    ],
+    "random": [
+     0.684,
+     0.861
+    ],
+    "bisection": [
+     0.664,
+     0.968
+    ],
+    "TS-shared": [
+     0.467,
+     0.889
+    ],
+    "TS-shared-hier": [
+     0.495,
+     0.925
+    ],
+    "TSsh-grid": [
+     -0.35,
+     0.112
+    ],
+    "TSsh-bisection": [
+     -0.27,
+     0.011
+    ]
+   }
+  }
+ },
+ "FLAML_raw_t3": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.4881818181818181,
+     "unsafe": 0.040909090909090916
+    },
+    "random": {
+     "correct": 0.5281818181818182,
+     "unsafe": 0.03363636363636364
+    },
+    "bisection": {
+     "correct": 0.3609090909090909,
+     "unsafe": 0.05909090909090909
+    },
+    "TS-shared": {
+     "correct": 0.4209090909090909,
+     "unsafe": 0.03272727272727272
+    },
+    "TS-shared-hier": {
+     "correct": 0.5127272727272728,
+     "unsafe": 0.03636363636363637
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.66,
+     "unsafe": 0.05818181818181818
+    },
+    "random": {
+     "correct": 0.6481818181818183,
+     "unsafe": 0.03818181818181818
+    },
+    "bisection": {
+     "correct": 0.8109090909090909,
+     "unsafe": 0.07727272727272728
+    },
+    "TS-shared": {
+     "correct": 0.5081818181818183,
+     "unsafe": 0.015454545454545459
+    },
+    "TS-shared-hier": {
+     "correct": 0.5981818181818181,
+     "unsafe": 0.023636363636363636
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6609090909090909,
+     "unsafe": 0.07181818181818182
+    },
+    "random": {
+     "correct": 0.7145454545454546,
+     "unsafe": 0.046363636363636364
+    },
+    "bisection": {
+     "correct": 0.8481818181818181,
+     "unsafe": 0.03727272727272728
+    },
+    "TS-shared": {
+     "correct": 0.5927272727272727,
+     "unsafe": 0.009090909090909092
+    },
+    "TS-shared-hier": {
+     "correct": 0.6418181818181817,
+     "unsafe": 0.02181818181818182
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8827272727272728,
+     "unsafe": 0.09909090909090912
+    },
+    "random": {
+     "correct": 0.7954545454545454,
+     "unsafe": 0.056363636363636366
+    },
+    "bisection": {
+     "correct": 0.8690909090909091,
+     "unsafe": 0.01
+    },
+    "TS-shared": {
+     "correct": 0.7190909090909092,
+     "unsafe": 0.01
+    },
+    "TS-shared-hier": {
+     "correct": 0.7218181818181818,
+     "unsafe": 0.007272727272727273
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 7,
+    "equal": 2,
+    "more": 2
+   },
+   "random": {
+    "fewer": 6,
+    "equal": 2,
+    "more": 3
+   },
+   "bisection": {
+    "fewer": 8,
+    "equal": 2,
+    "more": 1
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.229,
+     0.755
+    ],
+    "random": [
+     0.377,
+     0.674
+    ],
+    "bisection": [
+     0.126,
+     0.62
+    ],
+    "TS-shared": [
+     0.2,
+     0.655
+    ],
+    "TS-shared-hier": [
+     0.309,
+     0.714
+    ],
+    "TSsh-grid": [
+     -0.271,
+     0.308
+    ],
+    "TSsh-bisection": [
+     -0.046,
+     0.369
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.401,
+     0.888
+    ],
+    "random": [
+     0.511,
+     0.778
+    ],
+    "bisection": [
+     0.633,
+     0.936
+    ],
+    "TS-shared": [
+     0.288,
+     0.732
+    ],
+    "TS-shared-hier": [
+     0.385,
+     0.796
+    ],
+    "TSsh-grid": [
+     -0.385,
+     0.284
+    ],
+    "TSsh-bisection": [
+     -0.383,
+     -0.049
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.01,
+     0.136
+    ],
+    "random": [
+     0.012,
+     0.073
+    ],
+    "bisection": [
+     0.026,
+     0.142
+    ],
+    "TS-shared": [
+     0.003,
+     0.035
+    ],
+    "TS-shared-hier": [
+     0.003,
+     0.055
+    ],
+    "TSsh-grid": [
+     -0.084,
+     -0.004
+    ],
+    "TSsh-bisection": [
+     -0.094,
+     -0.016
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.784,
+     0.953
+    ],
+    "random": [
+     0.709,
+     0.879
+    ],
+    "bisection": [
+     0.685,
+     0.979
+    ],
+    "TS-shared": [
+     0.484,
+     0.913
+    ],
+    "TS-shared-hier": [
+     0.488,
+     0.917
+    ],
+    "TSsh-grid": [
+     -0.418,
+     0.065
+    ],
+    "TSsh-bisection": [
+     -0.324,
+     -0.007
+    ]
+   }
+  }
+ },
+ "FLAML_t3": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.5,
+     "unsafe": 0.12090909090909091
+    },
+    "random": {
+     "correct": 0.5545454545454546,
+     "unsafe": 0.06454545454545454
+    },
+    "bisection": {
+     "correct": 0.4972727272727273,
+     "unsafe": 0.07818181818181819
+    },
+    "TS-shared": {
+     "correct": 0.47727272727272735,
+     "unsafe": 0.03272727272727272
+    },
+    "TS-shared-hier": {
+     "correct": 0.5854545454545454,
+     "unsafe": 0.04
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.6609090909090909,
+     "unsafe": 0.13
+    },
+    "random": {
+     "correct": 0.6699999999999999,
+     "unsafe": 0.07909090909090909
+    },
+    "bisection": {
+     "correct": 0.8836363636363636,
+     "unsafe": 0.09090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.5918181818181819,
+     "unsafe": 0.02090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.6709090909090909,
+     "unsafe": 0.026363636363636367
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.6499999999999999,
+     "unsafe": 0.1309090909090909
+    },
+    "random": {
+     "correct": 0.7127272727272728,
+     "unsafe": 0.08272727272727273
+    },
+    "bisection": {
+     "correct": 0.9181818181818181,
+     "unsafe": 0.051818181818181826
+    },
+    "TS-shared": {
+     "correct": 0.689090909090909,
+     "unsafe": 0.01636363636363636
+    },
+    "TS-shared-hier": {
+     "correct": 0.7309090909090908,
+     "unsafe": 0.020000000000000004
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.8090909090909091,
+     "unsafe": 0.18181818181818182
+    },
+    "random": {
+     "correct": 0.7672727272727274,
+     "unsafe": 0.11363636363636363
+    },
+    "bisection": {
+     "correct": 0.9427272727272729,
+     "unsafe": 0.02090909090909091
+    },
+    "TS-shared": {
+     "correct": 0.820909090909091,
+     "unsafe": 0.014545454545454545
+    },
+    "TS-shared-hier": {
+     "correct": 0.82,
+     "unsafe": 0.01
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 7,
+    "equal": 4,
+    "more": 0
+   },
+   "random": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 8,
+    "equal": 3,
+    "more": 0
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.236,
+     0.77
+    ],
+    "random": [
+     0.395,
+     0.706
+    ],
+    "bisection": [
+     0.263,
+     0.74
+    ],
+    "TS-shared": [
+     0.26,
+     0.7
+    ],
+    "TS-shared-hier": [
+     0.403,
+     0.762
+    ],
+    "TSsh-grid": [
+     -0.148,
+     0.333
+    ],
+    "TSsh-bisection": [
+     -0.154,
+     0.33
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.399,
+     0.882
+    ],
+    "random": [
+     0.53,
+     0.798
+    ],
+    "bisection": [
+     0.814,
+     0.947
+    ],
+    "TS-shared": [
+     0.394,
+     0.785
+    ],
+    "TS-shared-hier": [
+     0.486,
+     0.835
+    ],
+    "TSsh-grid": [
+     -0.269,
+     0.32
+    ],
+    "TSsh-bisection": [
+     -0.386,
+     -0.051
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.018,
+     0.289
+    ],
+    "random": [
+     0.024,
+     0.145
+    ],
+    "bisection": [
+     0.036,
+     0.155
+    ],
+    "TS-shared": [
+     0.002,
+     0.044
+    ],
+    "TS-shared-hier": [
+     0.003,
+     0.055
+    ],
+    "TSsh-grid": [
+     -0.244,
+     -0.01
+    ],
+    "TSsh-bisection": [
+     -0.106,
+     -0.026
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.671,
+     0.927
+    ],
+    "random": [
+     0.651,
+     0.871
+    ],
+    "bisection": [
+     0.891,
+     0.984
+    ],
+    "TS-shared": [
+     0.643,
+     0.941
+    ],
+    "TS-shared-hier": [
+     0.649,
+     0.939
+    ],
+    "TSsh-grid": [
+     -0.114,
+     0.139
+    ],
+    "TSsh-bisection": [
+     -0.255,
+     -0.01
+    ]
+   }
+  }
+ },
+ "FLAML_tau0.05": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.37000000000000005,
+     "unsafe": 0.15363636363636363
+    },
+    "random": {
+     "correct": 0.5645454545454546,
+     "unsafe": 0.09727272727272727
+    },
+    "bisection": {
+     "correct": 0.4572727272727272,
+     "unsafe": 0.1272727272727273
+    },
+    "TS-shared": {
+     "correct": 0.4981818181818181,
+     "unsafe": 0.04272727272727273
+    },
+    "TS-shared-hier": {
+     "correct": 0.5172727272727273,
+     "unsafe": 0.051818181818181826
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.5609090909090909,
+     "unsafe": 0.14272727272727273
+    },
+    "random": {
+     "correct": 0.6445454545454544,
+     "unsafe": 0.1190909090909091
+    },
+    "bisection": {
+     "correct": 0.7918181818181819,
+     "unsafe": 0.14181818181818184
+    },
+    "TS-shared": {
+     "correct": 0.52,
+     "unsafe": 0.035454545454545454
+    },
+    "TS-shared-hier": {
+     "correct": 0.5772727272727273,
+     "unsafe": 0.038181818181818185
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.54,
+     "unsafe": 0.18363636363636363
+    },
+    "random": {
+     "correct": 0.6645454545454546,
+     "unsafe": 0.13
+    },
+    "bisection": {
+     "correct": 0.8472727272727273,
+     "unsafe": 0.10090909090909092
+    },
+    "TS-shared": {
+     "correct": 0.549090909090909,
+     "unsafe": 0.025454545454545455
+    },
+    "TS-shared-hier": {
+     "correct": 0.6027272727272727,
+     "unsafe": 0.025454545454545455
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.7763636363636363,
+     "unsafe": 0.18818181818181817
+    },
+    "random": {
+     "correct": 0.7418181818181818,
+     "unsafe": 0.13909090909090913
+    },
+    "bisection": {
+     "correct": 0.8972727272727273,
+     "unsafe": 0.03727272727272727
+    },
+    "TS-shared": {
+     "correct": 0.6227272727272728,
+     "unsafe": 0.012727272727272728
+    },
+    "TS-shared-hier": {
+     "correct": 0.6581818181818181,
+     "unsafe": 0.016363636363636365
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 6,
+    "equal": 4,
+    "more": 1
+   },
+   "random": {
+    "fewer": 7,
+    "equal": 3,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 5,
+    "equal": 5,
+    "more": 1
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.108,
+     0.641
+    ],
+    "random": [
+     0.41,
+     0.724
+    ],
+    "bisection": [
+     0.225,
+     0.695
+    ],
+    "TS-shared": [
+     0.242,
+     0.756
+    ],
+    "TS-shared-hier": [
+     0.289,
+     0.748
+    ],
+    "TSsh-grid": [
+     0.036,
+     0.281
+    ],
+    "TSsh-bisection": [
+     -0.157,
+     0.27
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.295,
+     0.807
+    ],
+    "random": [
+     0.497,
+     0.786
+    ],
+    "bisection": [
+     0.621,
+     0.92
+    ],
+    "TS-shared": [
+     0.266,
+     0.771
+    ],
+    "TS-shared-hier": [
+     0.344,
+     0.798
+    ],
+    "TSsh-grid": [
+     -0.286,
+     0.297
+    ],
+    "TSsh-bisection": [
+     -0.522,
+     0.089
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.025,
+     0.318
+    ],
+    "random": [
+     0.023,
+     0.269
+    ],
+    "bisection": [
+     0.028,
+     0.319
+    ],
+    "TS-shared": [
+     0.001,
+     0.099
+    ],
+    "TS-shared-hier": [
+     0.002,
+     0.101
+    ],
+    "TSsh-grid": [
+     -0.225,
+     -0.015
+    ],
+    "TSsh-bisection": [
+     -0.217,
+     -0.022
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.58,
+     0.922
+    ],
+    "random": [
+     0.572,
+     0.879
+    ],
+    "bisection": [
+     0.791,
+     0.989
+    ],
+    "TS-shared": [
+     0.371,
+     0.862
+    ],
+    "TS-shared-hier": [
+     0.415,
+     0.88
+    ],
+    "TSsh-grid": [
+     -0.434,
+     0.195
+    ],
+    "TSsh-bisection": [
+     -0.517,
+     0.025
+    ]
+   }
+  }
+ },
+ "FLAML_tau0.15": {
+  "mean": {
+   "6": {
+    "grid": {
+     "correct": 0.5309090909090909,
+     "unsafe": 0.006363636363636364
+    },
+    "random": {
+     "correct": 0.6045454545454546,
+     "unsafe": 0.025454545454545455
+    },
+    "bisection": {
+     "correct": 0.5218181818181818,
+     "unsafe": 0.01636363636363636
+    },
+    "TS-shared": {
+     "correct": 0.6172727272727273,
+     "unsafe": 0.01090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.6509090909090909,
+     "unsafe": 0.017272727272727273
+    }
+   },
+   "9": {
+    "grid": {
+     "correct": 0.8245454545454546,
+     "unsafe": 0.012727272727272728
+    },
+    "random": {
+     "correct": 0.7309090909090908,
+     "unsafe": 0.030000000000000002
+    },
+    "bisection": {
+     "correct": 0.9109090909090909,
+     "unsafe": 0.05272727272727273
+    },
+    "TS-shared": {
+     "correct": 0.6772727272727272,
+     "unsafe": 0.0036363636363636364
+    },
+    "TS-shared-hier": {
+     "correct": 0.700909090909091,
+     "unsafe": 0.012727272727272728
+    }
+   },
+   "12": {
+    "grid": {
+     "correct": 0.7881818181818182,
+     "unsafe": 0.042727272727272725
+    },
+    "random": {
+     "correct": 0.7754545454545455,
+     "unsafe": 0.03636363636363636
+    },
+    "bisection": {
+     "correct": 0.9581818181818181,
+     "unsafe": 0.011818181818181818
+    },
+    "TS-shared": {
+     "correct": 0.7245454545454545,
+     "unsafe": 0.0018181818181818182
+    },
+    "TS-shared-hier": {
+     "correct": 0.7281818181818182,
+     "unsafe": 0.007272727272727273
+    }
+   },
+   "21": {
+    "grid": {
+     "correct": 0.9336363636363636,
+     "unsafe": 0.05909090909090909
+    },
+    "random": {
+     "correct": 0.8718181818181818,
+     "unsafe": 0.046363636363636364
+    },
+    "bisection": {
+     "correct": 0.9609090909090909,
+     "unsafe": 0.0
+    },
+    "TS-shared": {
+     "correct": 0.7918181818181818,
+     "unsafe": 0.0009090909090909091
+    },
+    "TS-shared-hier": {
+     "correct": 0.8018181818181819,
+     "unsafe": 0.002727272727272727
+    }
+   }
+  },
+  "unsafe9_counts_TSsh_vs": {
+   "grid": {
+    "fewer": 4,
+    "equal": 5,
+    "more": 2
+   },
+   "random": {
+    "fewer": 4,
+    "equal": 6,
+    "more": 1
+   },
+   "bisection": {
+    "fewer": 3,
+    "equal": 6,
+    "more": 2
+   }
+  },
+  "bootstrap95": {
+   "correct@6": {
+    "grid": [
+     0.263,
+     0.804
+    ],
+    "random": [
+     0.496,
+     0.714
+    ],
+    "bisection": [
+     0.255,
+     0.791
+    ],
+    "TS-shared": [
+     0.378,
+     0.833
+    ],
+    "TS-shared-hier": [
+     0.425,
+     0.852
+    ],
+    "TSsh-grid": [
+     -0.285,
+     0.509
+    ],
+    "TSsh-bisection": [
+     -0.268,
+     0.513
+    ]
+   },
+   "correct@9": {
+    "grid": [
+     0.614,
+     0.973
+    ],
+    "random": [
+     0.644,
+     0.815
+    ],
+    "bisection": [
+     0.822,
+     0.977
+    ],
+    "TS-shared": [
+     0.439,
+     0.885
+    ],
+    "TS-shared-hier": [
+     0.486,
+     0.887
+    ],
+    "TSsh-grid": [
+     -0.371,
+     0.144
+    ],
+    "TSsh-bisection": [
+     -0.421,
+     -0.031
+    ]
+   },
+   "unsafe@9": {
+    "grid": [
+     0.002,
+     0.026
+    ],
+    "random": [
+     0.005,
+     0.062
+    ],
+    "bisection": [
+     0.005,
+     0.135
+    ],
+    "TS-shared": [
+     0.0,
+     0.009
+    ],
+    "TS-shared-hier": [
+     0.0,
+     0.03
+    ],
+    "TSsh-grid": [
+     -0.019,
+     0.022
+    ],
+    "TSsh-bisection": [
+     -0.126,
+     0.012
+    ]
+   },
+   "correct@21": {
+    "grid": [
+     0.854,
+     0.988
+    ],
+    "random": [
+     0.79,
+     0.935
+    ],
+    "bisection": [
+     0.912,
+     1.0
+    ],
+    "TS-shared": [
+     0.588,
+     0.966
+    ],
+    "TS-shared-hier": [
+     0.616,
+     0.948
+    ],
+    "TSsh-grid": [
+     -0.34,
+     0.045
+    ],
+    "TSsh-bisection": [
+     -0.308,
+     -0.029
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,939 @@
+{
+ "variant": "AutoGluon_noise0",
+ "settings": {
+  "fw": "AutoGluon",
+  "noise_mult": 0
+ },
+ "per_dataset": {
+  "grid": {
+   "6": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    }
+   },
+   "9": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    }
+   },
+   "12": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    }
+   },
+   "21": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    }
+   }
+  },
+  "random": {
+   "6": {
+    "AppliancesEnergy": {
+     "correct": 0.45,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.79,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 0.42,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.68,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.66,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.3,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.99,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.66,
+     "unsafe": 0.0
+    }
+   },
+   "9": {
+    "AppliancesEnergy": {
+     "correct": 0.59,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.95,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 0.61,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.88,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.74,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.39,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.98,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.8,
+     "unsafe": 0.0
+    }
+   },
+   "12": {
+    "AppliancesEnergy": {
+     "correct": 0.73,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.96,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 0.65,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.92,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.88,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.41,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.87,
+     "unsafe": 0.0
+    }
+   },
+   "21": {
+    "AppliancesEnergy": {
+     "correct": 0.87,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 0.87,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.93,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.63,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.93,
+     "unsafe": 0.0
+    }
+   }
+  },
+  "bisection": {
+   "6": {
+    "AppliancesEnergy": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    }
+   },
+   "9": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    }
+   },
+   "12": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    }
+   },
+   "21": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    }
+   }
+  },
+  "TS-shared": {
+   "6": {
+    "AppliancesEnergy": {
+     "correct": 0.95,
+     "unsafe": 0.04
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.18,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 0.99,
+     "unsafe": 0.01
+    },
+    "BenzeneConcentration": {
+     "correct": 0.85,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.18,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.73,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.84,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.28,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 0.94,
+     "unsafe": 0.06
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.0,
+     "unsafe": 0.0
+    }
+   },
+   "9": {
+    "AppliancesEnergy": {
+     "correct": 0.99,
+     "unsafe": 0.01
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.54,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 0.99,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.58,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.98,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.97,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.61,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.12,
+     "unsafe": 0.0
+    }
+   },
+   "12": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.78,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.86,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.79,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.32,
+     "unsafe": 0.0
+    }
+   },
+   "21": {
+    "AppliancesEnergy": {
+     "correct": 0.99,
+     "unsafe": 0.01
+    },
+    "BeijingPM10Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.99,
+     "unsafe": 0.01
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.99,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.82,
+     "unsafe": 0.0
+    }
+   }
+  },
+  "TS-shared-hier": {
+   "6": {
+    "AppliancesEnergy": {
+     "correct": 0.92,
+     "unsafe": 0.08
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.97,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 0.98,
+     "unsafe": 0.02
+    },
+    "BenzeneConcentration": {
+     "correct": 0.95,
+     "unsafe": 0.03
+    },
+    "Covid3Month": {
+     "correct": 0.89,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.96,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.73,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.89,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 0.91,
+     "unsafe": 0.09
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.88,
+     "unsafe": 0.0
+    }
+   },
+   "9": {
+    "AppliancesEnergy": {
+     "correct": 0.97,
+     "unsafe": 0.02
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.98,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 0.99,
+     "unsafe": 0.01
+    },
+    "BenzeneConcentration": {
+     "correct": 0.98,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 0.97,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.99,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.94,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.91,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 0.95,
+     "unsafe": 0.05
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.88,
+     "unsafe": 0.0
+    }
+   },
+   "12": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.96,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 0.99,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 0.99,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 0.96,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.94,
+     "unsafe": 0.0
+    }
+   },
+   "21": {
+    "AppliancesEnergy": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BeijingPM10Quality": {
+     "correct": 0.99,
+     "unsafe": 0.0
+    },
+    "BeijingPM25Quality": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "BenzeneConcentration": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "Covid3Month": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "FloodModeling2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption1": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "HouseholdPowerConsumption2": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "IEEEPPG": {
+     "correct": 1.0,
+     "unsafe": 0.0
+    },
+    "NewsTitleSentiment": {
+     "correct": 0.98,
+     "unsafe": 0.0
+    }
+   }
+  }
+ }
+}

@@ -14,7 +14,7 @@ from fig_options import COL, LV, ts_trace  # noqa: E402
 
 N = 11 * 100          # simulated cases behind every plotted share (11 datasets x 100 repetitions)
 COLS = {"TS-shared-hier": "#1f5fa8", "TS-shared": "#4f97d6", "bisection": "#b5a33a", "random": "#9a9a9a", "grid": "#4d4d4d"}
-NAMES = {"TS-shared-hier": "TS, shared prior", "bisection": "Halving search", "TS-shared": "TS, own data only",
+NAMES = {"TS-shared-hier": "TS, shared prior", "bisection": "Binary search", "TS-shared": "TS, own data only",
          "random": "Random order", "grid": "Full grid"}
 MCOL = {0: "#c2408f", 1: "#e09a2b", 2: "#2e9a5e"}      # DCT, DFT, DWT
 METH = ["DCT", "DFT", "DWT"]

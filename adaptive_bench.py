@@ -41,6 +41,7 @@ METHODS = ["dct", "dft", "dwt"]
 BUDGETS = [6, 9, 12, 15, 21, 30, 42]
 SEEDS = 100
 SIGMA_MIN = 0.02
+NOISE_DF = None  # None = Gaussian run-to-run noise (paper); a number = Student-t noise (robustness.py)
 TRACE = None  # set to a list to record (method, level, observed) of every run
 CONF = 0.5
 CELL_SD = 0.015
@@ -239,7 +240,10 @@ def run(method, f, sigma, B, tau, rng, logprior, sigma_model):
     sums = np.zeros((3, len(LEVELS))); cnts = np.zeros((3, len(LEVELS)), int)
 
     def pull(mi, li):
-        y = f[mi, li] + rng.normal(0, sigma)
+        if NOISE_DF is None:
+            y = f[mi, li] + rng.normal(0, sigma)
+        else:   # heavy-tailed Student-t noise with the same standard deviation (robustness check)
+            y = f[mi, li] + sigma * rng.standard_t(NOISE_DF) / np.sqrt(NOISE_DF / (NOISE_DF - 2))
         sums[mi, li] += y; cnts[mi, li] += 1
         if TRACE is not None:
             TRACE.append((mi, li, y))
