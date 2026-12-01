@@ -64,12 +64,13 @@ def fig_overview(res, out, ds="FloodModeling1"):
     for yv, mi in ends:
         yl = max(yv, prev + 3.2); prev = yl
         ax.text(6.4, yl, METH[mi], color=MCOL[mi], fontsize=6.6, va="center")
+    TS_DX = 0.26   # Thompson sampling circles sit slightly right of their measured point, so the grid stays visible
     for n, (mi, li, y) in enumerate(tr, 1):
-        ax.scatter(li + dx[mi], 100 * y, s=42, facecolor="white", edgecolor=MCOL[mi], linewidth=1.0, zorder=4)
-        ax.text(li + dx[mi], 100 * y, str(n), color=INK, fontsize=5.4, ha="center", va="center", zorder=5)
+        ax.scatter(li + dx[mi] + TS_DX, 100 * y, s=36, facecolor="white", edgecolor=MCOL[mi], linewidth=1.0, zorder=4)
+        ax.text(li + dx[mi] + TS_DX, 100 * y, str(n), color=INK, fontsize=5.1, ha="center", va="center", zorder=5)
     li, mi = ans
-    ax.annotate(f"answer: {METH[mi]}, {LV[li]}", xy=(li + dx[mi] + 0.1, 100 * r[mi, li] - 1.2),
-                xytext=(li + 0.9, -4.2), fontsize=6.4, va="top",
+    ax.annotate(f"answer: {METH[mi]}, {LV[li]}", xy=(li + dx[mi] - 0.02, 100 * r[mi, li] - 1.4),
+                xytext=(li - 0.65, -4.2), fontsize=6.4, va="top",
                 arrowprops=dict(arrowstyle="-", color=INK, lw=0.5, shrinkA=1, shrinkB=2))
     ax.set_xticks(x); ax.set_xticklabels(LV); ax.set_xlim(-0.4, 7.0)
     ax.set_ylim(-9, 50); ax.set_yticks([0, 10, 20, 30, 40, 50])
