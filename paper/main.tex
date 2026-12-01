@@ -112,7 +112,7 @@ Each dataset was compressed with DCT, DFT and DWT, keeping the largest coefficie
 \begin{equation}
   r_{m,\lvl} = \frac{\mathrm{RMSE}_{m,\lvl}}{\mathrm{RMSE}_{\text{uncompressed}}} - 1 .
 \end{equation}
-The AutoGluon grid is complete (231 compressed configurations); five FLAML configurations are missing.
+The AutoGluon grid is complete (231 compressed configurations). For FLAML, no predictions were stored for five configurations (three of AppliancesEnergy, two of FloodModeling2); the simulation treats these cells as unavailable, so no strategy can select them.
 
 \begin{figure}[t]
   \centering
@@ -172,7 +172,7 @@ For each dataset, budget $B \in \{6, 9, 12, 15, 21, 30, 42\}$ and strategy we si
 \section{Results}
 
 \subsection{RQ1: one level does not fit all}
-Figure~\ref{fig:heatmap} shows how differently the datasets react. On NewsTitleSentiment the AutoML error changes by less than 1\% at every level, and IEEEPPG tolerates 99\% dropping, which fits the denoising effect on this pulse dataset reported in the thesis \cite{kraus2024thesis}. On HouseholdPower1, on the other hand, the RMSE rises by more than 30\% already at the weakest level. Table~\ref{tab:onesize} makes the consequence explicit. If all datasets used the same level, 90\% would be too aggressive for five datasets and needlessly cautious for four others. The only level that is safe everywhere is no compression. On FLAML the individual answers differ from AutoGluon for a few datasets, for example AppliancesEnergy (50\% versus 97\%), which we attribute partly to the noise discussed above.
+Figure~\ref{fig:heatmap} shows how differently the datasets react. On NewsTitleSentiment the AutoML error changes by less than 1\% at every level, and IEEEPPG tolerates 99\% dropping, which fits the denoising effect on this pulse dataset reported in the thesis \cite{kraus2024thesis}. On HouseholdPower1, on the other hand, the RMSE rises by more than 30\% already at the weakest level. Table~\ref{tab:onesize} makes the consequence explicit. If all datasets used the same level, 90\% would be too aggressive for five datasets and needlessly cautious for four others. The only level that is safe everywhere is no compression. On FLAML the individual answers differ from AutoGluon for a few datasets, for example AppliancesEnergy (97\% on FLAML versus 50\% on AutoGluon), which we attribute partly to the noise discussed above.
 
 \begin{table}[t]
   \small
