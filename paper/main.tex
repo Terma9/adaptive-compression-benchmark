@@ -54,7 +54,7 @@ Sensors, meters and wearables produce time series faster than most organisations
   \label{fig:overview}
 \end{figure}
 
-In a working paper \cite{kraus2025wp} we benchmarked the Discrete Wavelet Transform (DWT), the Discrete Fourier Transform (DFT) and the Discrete Cosine Transform (DCT) on eight time series datasets and found that no method and no parameter setting was best everywhere. The bachelor thesis behind that paper \cite{kraus2024thesis} went one step further and asked how compression affects a downstream task. For every dataset, method and compression level, the compressed data were used to train two AutoML systems on a time series extrinsic regression task \cite{tan2021tser}. The thesis text reports eight datasets; the same pipeline was also run on three further datasets of the archive (HouseholdPower2, FloodModeling2 and NewsTitleSentiment), whose results appear here for the first time. This produced a complete grid of results, but it was expensive: every cell is a 20-minute AutoML run on a 24-core server, and one pass over the grid for one AutoML system took roughly 80 hours of training.
+In prior work \cite{kraus2025wp} we benchmarked the Discrete Wavelet Transform (DWT), the Discrete Fourier Transform (DFT) and the Discrete Cosine Transform (DCT) on eight time series datasets and found that no method and no parameter setting was best everywhere. The study behind that work \cite{kraus2024thesis} went one step further and asked how compression affects a downstream task. For every dataset, method and compression level, the compressed data were used to train two AutoML systems on a time series extrinsic regression task \cite{tan2021tser}. That study reports eight datasets; the same pipeline was also run on three further datasets of the archive (HouseholdPower2, FloodModeling2 and NewsTitleSentiment), whose results appear here for the first time. This produced a complete grid of results, but it was expensive: every cell is a 20-minute AutoML run on a 24-core server, and one pass over the grid for one AutoML system took roughly 80 hours of training.
 
 Looking at this grid again, we noticed two things. First, the answer to the practical question \emph{how strongly can I compress before the model gets noticeably worse?} differs a lot between datasets. Second, the grid itself is noisy. AutoML runs are not deterministic, each cell was run once, and some curves go down again at stronger compression, which is unlikely to be a real effect. A full grid is therefore both costly and, near the decision boundary, not fully reliable.
 
@@ -81,7 +81,7 @@ Thompson sampling \cite{thompson1933} draws a sample from the posterior and acts
 
 \section{Benchmark Data}
 
-The ground truth comes from the bachelor thesis \cite{kraus2024thesis}, which has not been published before. We summarise the setup here; compression details follow the working paper \cite{kraus2025wp}.
+The ground truth comes from our prior study \cite{kraus2024thesis}, whose AutoML results have not been published before. We summarise the setup here; compression details follow our prior work \cite{kraus2025wp}.
 
 \paragraph{Datasets.}
 Eleven datasets from the Monash, UEA and UCR time series extrinsic regression archive \cite{tan2020archive} were used (Table~\ref{tab:datasets}). They cover energy, environmental and health monitoring as well as one text-derived dataset, and their test sets range from 42 to almost 25{,}000 series.
@@ -172,7 +172,7 @@ For each dataset, budget $B \in \{6, 9, 12, 15, 21, 30, 42\}$ and strategy we si
 \section{Results}
 
 \subsection{RQ1: one level does not fit all}
-Figure~\ref{fig:heatmap} shows how differently the datasets react. On NewsTitleSentiment the AutoML error changes by less than 1\% at every level, and IEEEPPG tolerates 99\% dropping, which fits the denoising effect on this pulse dataset reported in the thesis \cite{kraus2024thesis}. On HouseholdPower1, on the other hand, the RMSE rises by more than 30\% already at the weakest level. Table~\ref{tab:onesize} makes the consequence explicit. If all datasets used the same level, 90\% would be too aggressive for five datasets and needlessly cautious for four others. The only level that is safe everywhere is no compression. On FLAML the individual answers differ from AutoGluon for a few datasets, for example AppliancesEnergy (97\% on FLAML versus 50\% on AutoGluon), which we attribute partly to the noise discussed above.
+Figure~\ref{fig:heatmap} shows how differently the datasets react. On NewsTitleSentiment the AutoML error changes by less than 1\% at every level, and IEEEPPG tolerates 99\% dropping, which fits the denoising effect on this pulse dataset reported in our prior study \cite{kraus2024thesis}. On HouseholdPower1, on the other hand, the RMSE rises by more than 30\% already at the weakest level. Table~\ref{tab:onesize} makes the consequence explicit. If all datasets used the same level, 90\% would be too aggressive for five datasets and needlessly cautious for four others. The only level that is safe everywhere is no compression. On FLAML the individual answers differ from AutoGluon for a few datasets, for example AppliancesEnergy (97\% on FLAML versus 50\% on AutoGluon), which we attribute partly to the noise discussed above.
 
 \begin{table}[t]
   \small
@@ -300,7 +300,7 @@ One compression level does not fit all datasets: the strongest level that keeps 
 All random seeds are fixed. The main simulation runs in a few minutes on a laptop, the robustness checks in about an hour. The benchmark table, the simulation and all figures are available at\newline \url{https://github.com/Terma9/adaptive-compression-benchmark}.
 
 \begin{acks}
-I thank Prof.\ Dr.\ Matthias Boehm and Carlos Enrique Muniz-Cuza for supervising the bachelor thesis on which this work builds, and the Big Data Engineering group (DAMS) at TU Berlin for providing the compute resources for the AutoML experiments.
+I thank Prof.\ Dr.\ Matthias Boehm and Carlos Enrique Muniz-Cuza for supervising the prior work on which this paper builds, and the Big Data Engineering group (DAMS) at TU Berlin for providing the compute resources for the AutoML experiments.
 \end{acks}
 
 \setlength{\bibsep}{1pt plus 0.3pt}
