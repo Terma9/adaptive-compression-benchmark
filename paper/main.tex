@@ -49,8 +49,8 @@ Sensors, meters and wearables produce time series faster than most organisations
 \begin{figure}[b]
   \centering
   \includegraphics[width=\columnwidth]{figures/fig_overview.pdf}
-  \caption{AutoML error increase (relative RMSE, \%) on FloodModeling1 with AutoGluon. Points: the 21 measured configurations of the full grid. Numbered circles: one illustrative simulated search of seven runs with Thompson sampling (shared prior), with noisy outcomes. Dashed: 10\% tolerance. The sampler names DWT at 90\%, the strongest level within the tolerance.}
-  \Description{Line chart of the measured AutoML error increase for DCT, DFT and DWT on FloodModeling1 with a dashed 10 percent line. DWT stays lowest. Seven numbered circles cluster around the 10 percent line, and the answer DWT at 90 percent is marked.}
+  \caption{AutoML error increase (relative RMSE, \%) on FloodModeling1 with AutoGluon. Points: the 21 measured configurations of the full grid. Numbered circles: the configurations evaluated by one illustrative Thompson sampling search of seven runs (shared prior), in order, drawn below the measured point they belong to; repeated evaluations are stacked. Dashed: 10\% tolerance. The sampler names DWT at 90\%, the strongest level within the tolerance.}
+  \Description{Line chart of the measured AutoML error increase for DCT, DFT and DWT on FloodModeling1 with a dashed 10 percent line. DWT stays lowest. Seven numbered circles below the curves mark the evaluated configurations, mostly DWT around the 10 percent line, and the answer DWT at 90 percent is marked.}
   \label{fig:overview}
 \end{figure}
 

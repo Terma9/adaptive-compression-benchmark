@@ -64,13 +64,19 @@ def fig_overview(res, out, ds="FloodModeling1"):
     for yv, mi in ends:
         yl = max(yv, prev + 3.2); prev = yl
         ax.text(6.4, yl, METH[mi], color=MCOL[mi], fontsize=6.6, va="center")
-    TS_DX = 0.26   # Thompson sampling circles sit slightly right of their measured point, so the grid stays visible
+    # Thompson sampling runs mark WHICH configuration was evaluated, in order: the first evaluation of a
+    # configuration sits on its measured point, repeated evaluations are stacked directly below it
+    FIRST, STACK = 2.9, 3.2   # first circle just below the measured point (which stays visible), repeats below it
+    seen = {}
     for n, (mi, li, y) in enumerate(tr, 1):
-        ax.scatter(li + dx[mi] + TS_DX, 100 * y, s=36, facecolor="white", edgecolor=MCOL[mi], linewidth=1.0, zorder=4)
-        ax.text(li + dx[mi] + TS_DX, 100 * y, str(n), color=INK, fontsize=5.1, ha="center", va="center", zorder=5)
+        k = seen.get((mi, li), 0); seen[(mi, li)] = k + 1
+        yy = 100 * r[mi, li] - FIRST - k * STACK
+        ax.scatter(li + dx[mi], yy, s=46, facecolor="white", edgecolor=MCOL[mi], linewidth=1.0, zorder=4)
+        ax.text(li + dx[mi], yy, str(n), color=INK, fontsize=5.4, ha="center", va="center", zorder=5)
     li, mi = ans
-    ax.annotate(f"answer: {METH[mi]}, {LV[li]}", xy=(li + dx[mi] - 0.02, 100 * r[mi, li] - 1.4),
-                xytext=(li - 0.65, -4.2), fontsize=6.4, va="top",
+    ybot = 100 * r[mi, li] - FIRST - (seen[(mi, li)] - 1) * STACK
+    ax.annotate(f"answer: {METH[mi]}, {LV[li]}", xy=(li + dx[mi] - 0.1, ybot - 0.6),
+                xytext=(li - 1.25, -4.2), fontsize=6.4, va="top",
                 arrowprops=dict(arrowstyle="-", color=INK, lw=0.5, shrinkA=1, shrinkB=2))
     ax.set_xticks(x); ax.set_xticklabels(LV); ax.set_xlim(-0.4, 7.0)
     ax.set_ylim(-9, 50); ax.set_yticks([0, 10, 20, 30, 40, 50])
@@ -78,7 +84,7 @@ def fig_overview(res, out, ds="FloodModeling1"):
     axes_style(ax)
     from matplotlib.lines import Line2D
     hd = [Line2D([], [], color="#777777", lw=0.9, marker="o", ms=2.6, label="measured (full grid, 21 runs)"),
-          Line2D([], [], ls="", marker="o", ms=5.5, mfc="white", mec="#777777", label="Thompson sampling runs, in order")]
+          Line2D([], [], ls="", marker="o", ms=6, mfc="white", mec="#777777", label="Thompson sampling runs, in order")]
     ax.legend(handles=hd, loc="upper left", frameon=False, fontsize=6.2, handletextpad=0.4)
     save(fig, out, "fig_overview")
 
